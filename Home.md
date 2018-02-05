@@ -40,6 +40,17 @@ Aprender a manejar la **herramienta libre** de diseño 3D **FreeCAD**, haciendo 
 * Ganador del premio [O'Reilly Open Source award 2017](https://www.oreilly.com/ideas/oreilly-open-source-awards-oscon-2017)
 * Casi 3 millones de visualizaciones en su [canal de youtube](https://www.youtube.com/channel/UClGE0Dq13T-64rNIMWxnMRQ), entre tutoriales, videoblog, fricadas...
 
+## Licencia
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
 
 

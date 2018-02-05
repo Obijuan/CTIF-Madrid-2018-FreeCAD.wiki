@@ -25,6 +25,10 @@ Aprender a manejar la **herramienta libre** de diseño 3D **FreeCAD**, haciendo 
 [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/obijuan-o-reilly-open-source-award.jpg]]
 
 * [Juan González Gómez](http://www.iearobotics.com/wiki/index.php?title=Juan_Gonzalez:Main) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+
 * Doctor en robótica por la Universidad Autónoma de Madrid, con mención europea (2008)
 * Ingeniero Superior de telecomunicaciones por la Universidad Politécnica de Madrid (2001)
 * Director del deptartamento de innovación y Robótica en BQ (2013 - 2016)

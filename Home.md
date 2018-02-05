@@ -1,4 +1,6 @@
-# Introducción al diseño e impresion 3D con FreeCAD
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/Home/Portada.png)
+
+# Introducción al diseño e impresión 3D con FreeCAD
 
 Curso de Diseño en FreeCAD del [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 

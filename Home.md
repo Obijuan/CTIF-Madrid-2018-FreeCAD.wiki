@@ -42,11 +42,9 @@ Aprender a manejar la **herramienta libre** de diseño 3D **FreeCAD**, haciendo 
 
 ## Licencia
 
-# Licencia
-
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
-# Enlaces
+## Enlaces
 
 * [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)

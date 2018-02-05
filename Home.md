@@ -18,6 +18,7 @@ Curso de Diseño en FreeCAD del [CTIF Madrid Capital](http://ctif.madridcapital.
 
 ## Resumen
 
+Aprender a manejar la **herramienta libre** de diseño 3D **FreeCAD**, haciendo énfasis en su aplicación para la **impresión 3D**
 
 ## Sobre el formador
 

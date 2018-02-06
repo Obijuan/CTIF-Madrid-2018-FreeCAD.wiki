@@ -23,3 +23,7 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 
 **NOTA**: En estos tutoriales se usa la versión **0.13**. Las ideas de cómo diseñar son las mismas, pero las opciones concretas de cómo hacer las cosas tiene ligeros cambios con respecto a la versión 0.17
 
+# Instalación de FreeCAD
+
+* Desde su página. Nos vamos a la [zona de Descargas](https://www.freecadweb.org/wiki/Download)
+

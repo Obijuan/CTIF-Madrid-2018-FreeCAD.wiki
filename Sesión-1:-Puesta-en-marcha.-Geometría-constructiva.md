@@ -30,7 +30,7 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 
 # Descarga de ejemplos
 
-* (Poner fichero a descargar)
+* [Sesion-1-freecad-ejemplos.zip](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-1/Sesion-1-freecad-ejemplos.zip)
 
 # Navegación básica
 

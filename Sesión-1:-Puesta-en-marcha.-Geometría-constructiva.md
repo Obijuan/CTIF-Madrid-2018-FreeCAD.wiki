@@ -95,3 +95,22 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 
 * [Pieza de la impresora Prusa Hephestos en Github](https://github.com/bq/prusa-i3-hephestos)
 * [Vitaminas y electrónica: En la biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
+
+* Monolito: 10:40:90
+  -Escenario: Parts. Geometría constructiva
+  -Ajuste preferencias: Visualizacion/Vista 3D/Navegacion 3D
+  -Cambio de color
+  -Material: Oro
+  -Vista perspectiva
+  -Sobreado
+  -Meter decimales
+
+* Geometría constructiva: Uniones
+  -Ejemplo 3:unión de 2 cubos
+  -Comprobar las propiedades: Editar/Preferencias/Diseño Piezas
+  -Cambiar tamaño cubo dentro de la fusion
+  -Ejemplo 4: piezas tetris
+
+* Geometría constructiva: Diferencias: Taladros
+  -Ejemplo 5: Taladro cilíndrico
+  -Ejercicio: Modificar taladro a 3mm

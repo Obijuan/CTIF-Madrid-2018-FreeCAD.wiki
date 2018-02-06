@@ -183,26 +183,11 @@ Al ir creando el **árbol de operaciones**, es imporante **nombrar** los diferen
 
 Para **eliminar el corte**, simplemente borramos el nuevo objeto creado. Los objetos originales no se borrarán
 
-
-
 ### Ejercicio: Pieza de mecano
 
 Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar los cilindros de los taladros
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-07-pieza-mecano.png)
 
-
-
-
-
-
-
-
-
-* Geometría constructiva: Diferencias: Taladros
-  * Ejemplo 5: Taladro cilíndrico
-  * Ejercicio: Modificar taladro a 3mm
-
-# Geometría constructiva
 
 

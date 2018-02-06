@@ -26,4 +26,5 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 # Instalación de FreeCAD
 
 * Desde su página. Nos vamos a la [zona de Descargas](https://www.freecadweb.org/wiki/Download)
+* Sin embargo, [instalaremos la 0.17](https://github.com/FreeCAD/FreeCAD/releases/tag/0.17_pre)
 

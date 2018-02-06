@@ -115,3 +115,7 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Geometría constructiva: Diferencias: Taladros
   * Ejemplo 5: Taladro cilíndrico
   * Ejercicio: Modificar taladro a 3mm
+
+# Geometría constructiva
+
+

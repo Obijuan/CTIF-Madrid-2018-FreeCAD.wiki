@@ -21,5 +21,5 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 
 * **FreeCAD. Temporada II** ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Tutorial_Freecad._Temporada_2)) ([Vídeos](https://www.youtube.com/playlist?list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb))
 
-**NOTA**: En estos tutoriales se usa la versión **0.13**. Las ideas de cómo diseñar son las mismas, pero las opciones concretas de cómo hacer las cosas tiene ligeros cambios con respecto a las versión 0.17
+**NOTA**: En estos tutoriales se usa la versión **0.13**. Las ideas de cómo diseñar son las mismas, pero las opciones concretas de cómo hacer las cosas tiene ligeros cambios con respecto a la versión 0.17
 

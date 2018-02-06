@@ -61,3 +61,13 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 * Arbol de piezas
 * Vistas: Congelacion y almacenamiento
 
+* **Ejercicio 1**: Crear 4 vistas diferentes: una de la botella, otra de la lata de coca-coca, otra del euro y otra del conjunto
+
+* **Ejercicio 2**: Guardar las vistas en un fichero. Cerrar Freecad. Abrir Freecad. Restaurar las vistas
+
+* **Ejercicio 3**: Colocar 4 ventanas diferentes. En cada una pondremos una de las vistas que hemos creado anteriormente
+
+
+
+
+ Guardarlas en un fichero. Cerrar Freecad. Abrir Freecad. Poner las 4 vistas en ventanas separadas

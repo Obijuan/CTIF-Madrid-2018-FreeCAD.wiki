@@ -9,4 +9,7 @@
   * Biblioteca de conocimiento
   * Formatos abiertos: Nunca perderás información
 * [Github FreeCAD](https://github.com/FreeCAD)
+  * FreeCAD/src/Base/Axis.cpp
+  * Personas que aportan
+  * Ver los últimos commits
 

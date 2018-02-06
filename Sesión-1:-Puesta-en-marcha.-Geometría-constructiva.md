@@ -42,8 +42,9 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 
 #### Notas
 * Configuración del Idioma
-* Enseñar a cambiar el estilo de la navegación
-* Configurar para navegación Blender
+
+* Enseñar a cambiar el estilo de la navegación  
+* Configurar para navegación Blender  
 * Zoom in/out: Con rueda del ratón
 * Rotación de la cámara: Apretar botón central + mover ratón
 * Desplazamiento de la cámara: Apretar botón central + mover ratón + shift

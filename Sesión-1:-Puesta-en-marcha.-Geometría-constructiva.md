@@ -67,4 +67,22 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 
 * **Ejercicio 3**: Colocar 4 ventanas diferentes. En cada una pondremos una de las vistas que hemos creado anteriormente
 
+### Ejemplo 2: Cúpula geodésica (domo)
+
+En este ejemplo vemos una **cúpula geodésica**, formada por varillas de madera y piezas impresas, de 4m de diámetro y 2m de alto
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-04-domo.png)
+
+* Abrir el fichero: [02-domo-3D.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/02-domo-3D.fcstd)
+
+* [Aquí puedes encontrar más información sobre el domo y su montaje](https://github.com/TecnoLab/domocraft/wiki)
+
+#### Notas
+* Ver las diferentes carpetas del domo
+* Ver las piezas impresas de cerca
+* Ver la lista de materiales
+* Ocultar /  Mostrar piezas (espacio)
+
+* **Ejercicio 4**: Crear las siguientes vistas: una con el domo sólo con las varillas azules y sus piezas. Otra sólo con las varillas blancas y sus piezas. Otra con la lista de materiales vista desde arriba. Y una cuarta con el detallde del ensamblaje de los tetones
+
 

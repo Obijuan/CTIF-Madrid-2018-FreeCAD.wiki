@@ -136,11 +136,6 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 * Meter decimales
 
 * **Ejercicio 6**: Hacer el Monolito de Odisea del Espacio, de dimensiones 10x40x90
-
-* Ejemplo 3:unión de 2 cubos
-* Comprobar las propiedades: Editar/Preferencias/Diseño Piezas
-* Cambiar tamaño cubo dentro de la fusion
-* Ejemplo 4: piezas tetris
   
 ## Operación de Unión
 
@@ -152,10 +147,11 @@ Cada vez que se hace una operación, queremos que automáticamente **se refine e
 
 La operación de unión se puede usar también con **objetos que no se tocan**. Esto nos resultará muy útil para agrupar objetos, y poder restarlos todos de una vez 
 
+* **Ejemplo 3**:unión de 2 cubos
+  * Comprobar las propiedades: Editar/Preferencias/Diseño Piezas
+  * Cambiar tamaño cubo dentro de la fusion
 
-
-
-
+* **Ejemplo 4**: piezas tetris
 
 ### Objeto primitivo: cilindro
 

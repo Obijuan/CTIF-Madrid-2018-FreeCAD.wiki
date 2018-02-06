@@ -97,6 +97,91 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * [Pieza de la impresora Prusa Hephestos en Github](https://github.com/bq/prusa-i3-hephestos)
 * [Vitaminas y electrónica: En la biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
 
+# Geometría Constructiva
+
+Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría constructiva**. Los **objetos primitivos**, como cubos, esferas, cilindros, etc se **combinan** entre sí aplicando las **operaciones booleanas**: uniones, diferencias e intersecciones. Primero se colocan los objetos primitivos (traslaciones, rotaciones) y luego se aplican estas operaciones
+
+### Traslaciones
+
+* Abrimos el fichero con los objetos de referencia: [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd)
+
+* Seleccionamos el **Escenario de trabajo Parts**
+
+* **Ejemplo 1**: Mover la moneda de Euro
+* **Ejercicio 1**: Colocar los objetos de referencia como se muestra en esta imagen:
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-tras-01.png)
+
+#### Nota Avanzada
+
+En realidad, para colocar los objetos se usan las herramientas disponibles en el **escenario Draft**, que nos permiten colocar objetos exactamente donde queremos: en el extremo de una línea, en su punto medio, en el centro de una circunferencia, etc.
+
+Sin embargo, para aprender a modelar con la técnica de geometría descriptiva empezaremos haciendo **traslaciones simples**
+
+### Objeto primitivo "Hola mundo": un cubo
+
+* Activar el sistema de referencia origen (cruz de los ejes)
+* Colocar un cubo
+
+Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque tenemos los otros objetos de referencia para comparar
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-02-cubo.png)
+
+* Ver las propiedades del Cubo
+* Cambiar sus dimensiones
+* Ejemplo: Dejar las dimensiones 10x10x3mm
+
+### Objeto primitivo: cilindro
+
+* Colocamos un cilindro
+* Lo seleccionamos y lo visualizamos para que ocupe toda la pantalla (u ocultamos los objetos de referencia)
+* Vemos sus propiedades
+* Cambiamos el radio a 1.6mm
+* Ejemplo: Lo situamos en el centro de la caja, en la posicion x=5, y=5, z=0
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-03-cilindro.png)
+
+### Operanción de Diferencia
+
+Realizaremos un **taladro** en la caja. Usaremos el cilindro como **broca de la taladradora** y la **operación de diferencia** para restárselo a la caja
+
+* **Desplazamos** el cilindro en el **eje z** para que **atraviese** la caja por completo
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-04-taladro-1.png)
+
+* Relizamos la diferencia
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-05-taladro-2.png)
+
+Al hacer la operación de diferencia, **aparece un nuevo objeto** resultado de la restar al primer objeto el segundo. En total tendremos 3 objetos. Los objetos originales están ocultos
+
+Esto nos permite poder **modificar la pieza sin tener que volver a hacer la operación**. Si modificamos el radio del cilindro, automáticamente se **recalculará** la pieza. Lo mismo con las dimensiones de la caja
+
+Al ir creando el **árbol de operaciones**, es imporante **nombrar** los diferentes objetos (documentar) para poder encontrarlos más fácilmente cuando el diseño crezca
+
+Para **eliminar el corte**, simplemente borramos el nuevo objeto creado. Los objetos originales no se borrarán
+
+### Operación de Unión
+
+Usaremos la operacion de unión para fusionar dos cubos por sus esquinas
+
+Cada vez que se hace una operación, queremos que automáticamente **se refine el nuevo objeto creado**, para **eliminar las aristas sobrantes**. Esto hay que configurarlos en **Preferencias/Diseño** de Piezas en la pestaña de **General** hay que activar **las tres primeras opciones que aparecen**
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-06-union-cubos.png)
+
+La operación de unión se puede usar también con **objetos que no se tocan**. Esto nos resultará muy útil para agrupar objetos, y poder restarlos todos de una vez
+
+### Ejercicio: Pieza de mecano
+
+Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar los cilindros de los taladros
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-07-pieza-mecano.png)
+
+
+
+
+
+
 * Monolito: 10:40:90
   * Escenario: Parts. Geometría constructiva
   * Ajuste preferencias: Visualizacion/Vista 3D/Navegacion 3D

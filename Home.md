@@ -14,7 +14,7 @@ Curso del [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 * **FIN DE ACTIVIDAD**: Martes, 27 Febrero 2018
 * **FECHAS/HORARIO**: 6, 8, 13, 20, 22 y 27 de febrero (Martes y jueves de 16:30 a 20:00)
 * **Total horas curso**: 50
-* **Total horas presenciles**: 21
+* **Total horas presenciales**: 21
 
 ## Resumen
 

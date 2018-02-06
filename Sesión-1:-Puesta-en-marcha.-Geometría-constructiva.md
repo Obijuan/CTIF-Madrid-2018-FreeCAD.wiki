@@ -68,6 +68,3 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 * **Ejercicio 3**: Colocar 4 ventanas diferentes. En cada una pondremos una de las vistas que hemos creado anteriormente
 
 
-
-
- Guardarlas en un fichero. Cerrar Freecad. Abrir Freecad. Poner las 4 vistas en ventanas separadas

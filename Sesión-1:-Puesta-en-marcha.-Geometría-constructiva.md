@@ -85,4 +85,13 @@ En este ejemplo vemos una **cúpula geodésica**, formada por varillas de madera
 
 * **Ejercicio 4**: Crear las siguientes vistas: una con el domo sólo con las varillas azules y sus piezas. Otra sólo con las varillas blancas y sus piezas. Otra con la lista de materiales vista desde arriba. Y una cuarta con el detallde del ensamblaje de los tetones
 
+#### Ejemplo 3: Prusa i3
 
+Vamos a ver el **modelo 3D** de la impresora 3D **Prusa i3**. Abrimos el fichero 03-prusa-hephestos-assembly.fcstd
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-02-Prusa.png)
+
+El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo**. Este modelo contiene sólo el **ensamblaje de la Impresora**. Para ver cómo están modelados los diferentes elementos consultar:
+
+* [Pieza de la impresora Prusa Hephestos en Github](https://github.com/bq/prusa-i3-hephestos)
+* [Vitaminas y electrónica: En la biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)

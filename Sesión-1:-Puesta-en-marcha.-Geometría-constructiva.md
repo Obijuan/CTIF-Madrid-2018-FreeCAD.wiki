@@ -135,8 +135,12 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 * Sobreado
 * Meter decimales
 
-* **Ejercicio 6**: Hacer el Monolito de Odisea del Esacio, de dimensiones 10x40x90
+* **Ejercicio 6**: Hacer el Monolito de Odisea del Espacio, de dimensiones 10x40x90
 
+* Ejemplo 3:unión de 2 cubos
+* Comprobar las propiedades: Editar/Preferencias/Diseño Piezas
+* Cambiar tamaño cubo dentro de la fusion
+* Ejemplo 4: piezas tetris
   
  
 
@@ -175,15 +179,7 @@ Al ir creando el **árbol de operaciones**, es imporante **nombrar** los diferen
 
 Para **eliminar el corte**, simplemente borramos el nuevo objeto creado. Los objetos originales no se borrarán
 
-### Operación de Unión
 
-Usaremos la operacion de unión para fusionar dos cubos por sus esquinas
-
-Cada vez que se hace una operación, queremos que automáticamente **se refine el nuevo objeto creado**, para **eliminar las aristas sobrantes**. Esto hay que configurarlos en **Preferencias/Diseño** de Piezas en la pestaña de **General** hay que activar **las tres primeras opciones que aparecen**
-
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-06-union-cubos.png)
-
-La operación de unión se puede usar también con **objetos que no se tocan**. Esto nos resultará muy útil para agrupar objetos, y poder restarlos todos de una vez
 
 ### Ejercicio: Pieza de mecano
 
@@ -198,11 +194,6 @@ Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar l
 
 
 
-* Geometría constructiva: Uniones
-  * Ejemplo 3:unión de 2 cubos
-  * Comprobar las propiedades: Editar/Preferencias/Diseño Piezas
-  * Cambiar tamaño cubo dentro de la fusion
-  * Ejemplo 4: piezas tetris
 
 * Geometría constructiva: Diferencias: Taladros
   * Ejemplo 5: Taladro cilíndrico

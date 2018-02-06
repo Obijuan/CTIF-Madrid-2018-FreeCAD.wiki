@@ -32,4 +32,32 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 
 * (Poner fichero a descargar)
 
+# Navegación básica
+
+¡Empezamos con FreeCAD! Vamos a navegar por algunos **proyectos ya hechos**, para familiarizarnos con la interfaz gráfica y la navegación en 3D
+
+#### Ejemplo 1: Escenario con botella, lata y moneda
+
+* Abrir el ejemplo 01-bottle-can-euro.fcstd
+
+#### Notas
+* Configuración del Idioma
+* Enseñar a cambiar el estilo de la navegación
+* Configurar para navegación Blender
+* Zoom in/out: Con rueda del ratón
+* Rotación de la cámara: Apretar botón central + mover ratón
+* Desplazamiento de la cámara: Apretar botón central + mover ratón + shift
+* Ajustar el modelo 3D a la pantalla
+* Ajustar el modelo 3D seleccionado a la pantalla 
+* Vista ortográfica / perspectiva (teclas p, o)
+* Botón de vistas: axonometrica, frontal, lateral, superior
+* Botón de estilo
+* crear una vista nueva
+* Organizar las ventanas en mosaico
+* Acoplar/desacoplar ventanas (teclas d, u)
+* Quitar y poner panel (vista combinada)
+* Desacoplar panel
+* Ocultar/ver piezas (espacio)
+* Arbol de piezas
+* Vistas: Congelacion y almacenamiento
 

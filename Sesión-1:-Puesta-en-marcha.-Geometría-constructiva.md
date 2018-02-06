@@ -49,12 +49,12 @@ Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
 * Desplazamiento de la cámara: Apretar botón central + mover ratón + shift
 * Ajustar el modelo 3D a la pantalla
 * Ajustar el modelo 3D seleccionado a la pantalla 
-* Vista ortográfica / perspectiva (teclas p, o)
+* Vista ortográfica / perspectiva
 * Botón de vistas: axonometrica, frontal, lateral, superior
 * Botón de estilo
 * crear una vista nueva
 * Organizar las ventanas en mosaico
-* Acoplar/desacoplar ventanas (teclas d, u)
+* Acoplar/desacoplar ventanas
 * Quitar y poner panel (vista combinada)
 * Desacoplar panel
 * Ocultar/ver piezas (espacio)

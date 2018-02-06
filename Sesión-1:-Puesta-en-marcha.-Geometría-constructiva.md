@@ -101,24 +101,24 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 
 Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría constructiva**. Los **objetos primitivos**, como cubos, esferas, cilindros, etc se **combinan** entre sí aplicando las **operaciones booleanas**: uniones, diferencias e intersecciones. Primero se colocan los objetos primitivos (traslaciones, rotaciones) y luego se aplican estas operaciones
 
-### Traslaciones
+## Traslaciones
 
-* Abrimos el fichero con los objetos de referencia: [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd)
+* Abrimos el fichero con los objetos de referencia: [01-bottle-can-euro.fcstd](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-1/01-bottle-can-euro.fcstd)
 
 * Seleccionamos el **Escenario de trabajo Parts**
 
 * **Ejemplo 1**: Mover la moneda de Euro
-* **Ejercicio 1**: Colocar los objetos de referencia como se muestra en esta imagen:
+* **Ejercicio 5**: Colocar los objetos de referencia como se muestra en esta imagen:
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-tras-01.png)
 
-#### Nota Avanzada
+### Nota Avanzada
 
 En realidad, para colocar los objetos se usan las herramientas disponibles en el **escenario Draft**, que nos permiten colocar objetos exactamente donde queremos: en el extremo de una línea, en su punto medio, en el centro de una circunferencia, etc.
 
 Sin embargo, para aprender a modelar con la técnica de geometría descriptiva empezaremos haciendo **traslaciones simples**
 
-### Objeto primitivo "Hola mundo": un cubo
+## Objeto primitivo "Hola mundo": un cubo
 
 * Activar el sistema de referencia origen (cruz de los ejes)
 * Colocar un cubo
@@ -129,7 +129,21 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 
 * Ver las propiedades del Cubo
 * Cambiar sus dimensiones
+* Cambio de color
+* Material: Oro
 * Ejemplo: Dejar las dimensiones 10x10x3mm
+* Sobreado
+* Meter decimales
+
+* **Ejercicio 6**: Hacer el Monolito de Odisea del Esacio, de dimensiones 10x40x90
+
+  
+ 
+
+
+
+
+
 
 ### Objeto primitivo: cilindro
 
@@ -182,14 +196,7 @@ Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar l
 
 
 
-* Monolito: 10:40:90
-  * Escenario: Parts. Geometría constructiva
-  * Ajuste preferencias: Visualizacion/Vista 3D/Navegacion 3D
-  * Cambio de color
-  * Material: Oro
-  * Vista perspectiva
-  * Sobreado
-  * Meter decimales
+
 
 * Geometría constructiva: Uniones
   * Ejemplo 3:unión de 2 cubos

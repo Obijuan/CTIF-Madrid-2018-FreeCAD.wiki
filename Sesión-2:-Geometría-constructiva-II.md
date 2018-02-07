@@ -24,18 +24,39 @@ Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/Acerc
 * Observar la generatriz
 * ¡La generatriz NO sale si estamos en modo sombreado!. Probar en diferentes modos: alhambrico, sombreado...
 * Propiedades del cilincro: Radio, Altura, Ángulo
-* **Ejercicio**: Ficha de casino: Cilincro con Radio:20, Altura: 3. ¡Pieza de referencia!
-* **Ejercicio**: Exportar la ficha de casino a formato STL, para imprimir en 3D
+## **Ejercicio 1**: Ficha de casino
 
-# Laminando con Repetier
+* Hacer un ficha de casino. Es un cilindro con las siguientes medidas: Radio:20mm (40 diámetro). Altura: 3mm.
+* Exportar la ficha de casino a formato STL, para imprimir en 3D
 
 # Imprimiendo en 3D
 
-* **Ejercicio: Imprimir ficha de casino**
+## Laminando con Repetier
+
+**NOTA**: Repetier Host NO ES SOFTWARE LIBRE. Se incluye en esta documentación porque es el empleado por el fabricante de la máquina del curso. Yo no lo uso, y entra en conflico con mi ética personal. El software de laminado que uso es [Cura](https://ultimaker.com/en/products/ultimaker-cura-software) o [Slic3r](http://slic3r.org/), que sí son software libre, y por tanto, cualquier desarrolladore de la comunidad los puede estudiar, modificar, mejorar o distribuir
+
+* [Descargar e Instalar Repetier Host](https://www.repetier.com/)
+
+* **Abrir la ficha de casino** (fichero STL): Archivo/Archivo o bien arrastrar el fichero
+
+* Para laminar, nos vamos a la pestaña "Slicer" y le damos a la opción "Slice con curaengine" (en mi caso). Esto depende del laminador instalado debajo
+
+* Desde la pestaña "Print Preview" podemos ver los detalles del laminado
+
+* Pinchamos en Mostrar Rango de capas
+* Primera capa: 0
+* Ultima capa: usamos la barra de desplazamiento (slider) para ver las capas
+
+* Exportamos el fichero GCODE a un fichero, o lo guardamos directamente en una tarjeta SD
+* Otra opción: Conectar el ordenador a la impresora y usar la pestaña Control Manual
+
+## Ejercicio: Imprimir ficha de casino
+
+## Ejercicio: Soporte para el móvil
 
 Mientras se imprime la ficha o fichas, en paralelo se propone este ejercicio:
 
-* **Ejercicio**: Diseñar un soporte de móvil usando Cubos, traslaciones y Uniones
+Diseñar un soporte de móvil usando Cubos, traslaciones y Uniones
 
 # Copia de Objetos
 

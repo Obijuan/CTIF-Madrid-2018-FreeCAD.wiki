@@ -25,6 +25,11 @@ Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/Acerc
 * ¡La generatriz NO sale si estamos en modo sombreado!. Probar en diferentes modos: alhambrico, sombreado...
 * Propiedades del cilincro: Radio, Altura, Ángulo
 * **Ejercicio**: Ficha de casino: Cilincro con Radio:20, Altura: 3. ¡Pieza de referencia!
+* **Ejercicio**: Exportar la ficha de casino a formato STL, para imprimir en 3D
+
+# Laminando con Repetier
+
+* **Ejercicio: Imprimir ficha de casino**
 
 --------
 

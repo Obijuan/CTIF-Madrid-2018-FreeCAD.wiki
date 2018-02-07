@@ -3,8 +3,14 @@
 * [Repo de FreeCAD en Github](https://github.com/FreeCAD/FreeCAD)
 
 # Configuración
-* 
 
+* Idioma
+* Refinado
+* Navegación
+* Nuevo documento
+* Arranque en part
+* Antialiasing
+* Fondo
 
 
 --------

@@ -62,6 +62,9 @@ Diseñar un soporte de móvil usando Cubos, traslaciones y Uniones
 
 # Copia de Objetos
 
+* Colocar un cubo
+* Copiarlo con Copy & paste
+
 * **Ejercicio**: Pieza de Lego, con copias simples de cilindros
 
 # Operación de Diferencia

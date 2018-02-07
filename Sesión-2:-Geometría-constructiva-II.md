@@ -23,6 +23,8 @@ Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/Acerc
 * Colocar cilindro
 * Observar la generatriz
 * ¡La generatriz NO sale si estamos en modo sombreado!. Probar en diferentes modos: alhambrico, sombreado...
+* Propiedades del cilincro: Radio, Altura, Ángulo
+
 
 --------
 

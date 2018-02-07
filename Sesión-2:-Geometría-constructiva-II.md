@@ -4,15 +4,16 @@
 
 # Configuración
 
-Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/sobre Freecad)
+Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/Acerca Freecad)
 
-* Idioma
-* Refinado
-* Navegación
-* Nuevo documento
-* Arranque en part
-* Antialiasing
-* Fondo
+* **Idioma**: General/General/Idioma
+* **Iniciar con Part**: General/General/Iniciar (Escenario Part)
+* **Documento nuevo al arrancar**: General/Documento/Crear un documento nuevo al iniciar
+* **Navegación Blender**: Visualización/Vista 3D/Navegación 3D = Blender
+* **Antialiasing**: Visualización/Vista 3D/Anti-aliasing (MSAA 8x)
+* **Fondo**: Visualización/Colores/Color de Fondo
+* **Refinado**: Diseño de piezas/General/Configuraciones del modelo: Activar las 3 opciones
+
 
 
 --------

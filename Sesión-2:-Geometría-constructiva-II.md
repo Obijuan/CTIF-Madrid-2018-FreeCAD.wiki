@@ -16,11 +16,17 @@ Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/Acerc
 * **Fondo**: Visualización/Colores/Color de Fondo
 * **Refinado**: Diseño de piezas/General/Configuraciones del modelo: Activar las 3 opciones
 
+* **Cerrar FreeCAD** y volver a entrar para asegurarse que todo está ok
 
+# Objeto primitivo: cilindro
+
+* Colocar cilindro
+* Observar la generatriz
+* ¡La generatriz NO sale si estamos en modo sombreado!. Probar en diferentes modos: alhambrico, sombreado...
 
 --------
 
-### Objeto primitivo: cilindro
+
 
 * Colocamos un cilindro
 * Lo seleccionamos y lo visualizamos para que ocupe toda la pantalla (u ocultamos los objetos de referencia)

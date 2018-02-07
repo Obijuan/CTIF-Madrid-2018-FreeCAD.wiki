@@ -111,9 +111,25 @@ Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar l
 
 ### Ejercicio: Porta-Pendrives
 
+Hacer un porta-pendrives para tres
+
 ### Ejercicio Porta-pendrive redondeado
 
-### Ejercicio soporte móviles usando diferencias
+Modificar el portapendrive anterior para que los lados derecho e izquierdo estén redondeados (usandos cilindros)
+
+### Ejercicio: Castillo básico
+
+* Hacer el castillo básico y que luego ellos lo repitan
+
+### Ejercicio: Anillo Osito
+
+* Hacer el anillo osito, y que ellos lo repitan
+
+### Ejercicio: Anillo Diablillo
+
+* Hacer el anillo de diablillo
+
+### Ejercicio: Moneda space-invaders
 
 # Repeticiones
 

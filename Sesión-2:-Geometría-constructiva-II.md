@@ -29,23 +29,27 @@ Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/Acerc
 
 # Laminando con Repetier
 
+# Imprimiendo en 3D
+
 * **Ejercicio: Imprimir ficha de casino**
 
---------
+Mientras se imprime la ficha o fichas, en paralelo se propone este ejercicio:
 
+* **Ejercicio**: Diseñar un soporte de móvil usando Cubos, traslaciones y Uniones
 
+# Copia de Objetos
 
-* Colocamos un cilindro
-* Lo seleccionamos y lo visualizamos para que ocupe toda la pantalla (u ocultamos los objetos de referencia)
-* Vemos sus propiedades
-* Cambiamos el radio a 1.6mm
+* **Ejercicio**: Pieza de Lego, con copias simples de cilindros
+
+# Operación de Diferencia
+
+Realizaremos un **taladro** en la caja. Usaremos el cilindro como **broca de la taladradora** y la **operación de diferencia** para restárselo a la caja
+
+* Colocar caja de 10,10,2
+* Cilindro de radio 1.6mm
 * Ejemplo: Lo situamos en el centro de la caja, en la posicion x=5, y=5, z=0
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-03-cilindro.png)
-
-### Operanción de Diferencia
-
-Realizaremos un **taladro** en la caja. Usaremos el cilindro como **broca de la taladradora** y la **operación de diferencia** para restárselo a la caja
 
 * **Desplazamos** el cilindro en el **eje z** para que **atraviese** la caja por completo
 
@@ -68,6 +72,16 @@ Para **eliminar el corte**, simplemente borramos el nuevo objeto creado. Los obj
 Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar los cilindros de los taladros
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-07-pieza-mecano.png)
+
+### Ejercicio: Porta-Pendrives
+
+### Ejercicio Porta-pendrive redondeado
+
+### Ejercicio soporte móviles usando diferencias
+
+# Repeticiones
+
+
 
 
 

@@ -50,9 +50,11 @@ Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/Acerc
 * Exportamos el fichero GCODE a un fichero, o lo guardamos directamente en una tarjeta SD
 * Otra opción: Conectar el ordenador a la impresora y usar la pestaña Control Manual
 
-## Ejercicio: Imprimir ficha de casino
+## Ejercicio 2: Imprimir ficha de casino
 
-## Ejercicio: Soporte para el móvil
+Imprimiremos la ficha de casino que hemos creado en el apartado anterior
+
+## Ejercicio 3: Soporte para el móvil
 
 Mientras se imprime la ficha o fichas, en paralelo se propone este ejercicio:
 

@@ -71,7 +71,9 @@ Diseñar un soporte de móvil usando Cubos, traslaciones y Uniones
 
 * Ejemplo: pieza de lego de 4 tetones (copias de cilindros)
 
-## **Ejercicio**: Hacer una pieza de lego de 6 tetones
+## **Ejercicio**: Pieza de Lego
+
+Hacer una pieza de lego de 6 tetones
 
 # Operación de Diferencia
 

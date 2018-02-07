@@ -4,6 +4,8 @@
 
 # Configuración
 
+Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/sobre Freecad)
+
 * Idioma
 * Refinado
 * Navegación

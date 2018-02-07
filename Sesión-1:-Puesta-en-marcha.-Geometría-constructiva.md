@@ -151,5 +151,5 @@ La operación de unión se puede usar también con **objetos que no se tocan**. 
   * Comprobar las propiedades: Editar/Preferencias/Diseño Piezas
   * Cambiar tamaño cubo dentro de la fusion
 
-* **Ejemplo 4**: piezas tetris
+* **Ejercicio**: piezas tetris
 

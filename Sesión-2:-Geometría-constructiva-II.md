@@ -64,6 +64,10 @@ Diseñar un soporte de móvil usando Cubos, traslaciones y Uniones
 
 * Colocar un cubo
 * Copiarlo con Copy & paste
+* Los dos cubos son independientes
+* Unir los dos cubos formando un objeto compuesto
+* Hacer la copia del nuevo objeto con copy & paste (sin copiar dependencias)
+* Mostrar que los cubos báscicos son los mismos
 
 * **Ejercicio**: Pieza de Lego, con copias simples de cilindros
 

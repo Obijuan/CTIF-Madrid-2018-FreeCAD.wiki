@@ -6,6 +6,8 @@
 
 Arrancar FreeCAD. ¡Nos aseguramos que estamos en **FreeCAD 0.17**! (Ayuda/Acerca Freecad)
 
+* Entrar en **escenario Part**
+* Entramos en **Editar/Preferencias**
 * **Idioma**: General/General/Idioma
 * **Iniciar con Part**: General/General/Iniciar (Escenario Part)
 * **Documento nuevo al arrancar**: General/Documento/Crear un documento nuevo al iniciar

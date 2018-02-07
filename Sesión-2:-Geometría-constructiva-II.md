@@ -101,6 +101,8 @@ Al ir creando el **árbol de operaciones**, es imporante **nombrar** los diferen
 
 Para **eliminar el corte**, simplemente borramos el nuevo objeto creado. Los objetos originales no se borrarán
 
+* **Ejemplo**: Pieza con 2 taladros. Antes de hacer la diferencia, unimos los taladros (la diferencia sólo permite 2 elementos)
+
 ### Ejercicio: Pieza de mecano
 
 Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar los cilindros de los taladros

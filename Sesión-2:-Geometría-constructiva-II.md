@@ -69,7 +69,7 @@ Diseñar un soporte de móvil usando Cubos, traslaciones y Uniones
 * Hacer la copia del nuevo objeto con copy & paste (sin copiar dependencias)
 * Mostrar que los cubos báscicos son los mismos
 
-* Ejemplo: pieza de lego de 4 tetones (copias de cilindros)
+* **Ejemplo**: pieza de lego de 4 tetones (copias de cilindros)
 
 ## **Ejercicio**: Pieza de Lego
 

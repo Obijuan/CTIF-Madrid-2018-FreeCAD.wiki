@@ -125,11 +125,11 @@ Modificar el portapendrive anterior para que los lados derecho e izquierdo esté
 
 ### Ejercicio: Castillo básico
 
-* Hacer el castillo básico y que luego ellos lo repitan
+* Hacer el castillo básico
 
 ### Ejercicio: Anillo Osito
 
-* Hacer el anillo osito, y que ellos lo repitan
+* Hacer el anillo osito
 
 ### Ejercicio: Anillo Diablillo
 

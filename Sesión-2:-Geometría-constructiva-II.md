@@ -75,6 +75,10 @@ Diseñar un soporte de móvil usando Cubos, traslaciones y Uniones
 
 Hacer una pieza de lego de 6 tetones
 
+## **Ejercicio**: Moneda de Space Invaders
+
+Usando cubos de 10mm para representar pixeles, diseñaremos la moneda del mítico juego Space Invaders
+
 # Operación de Diferencia
 
 Realizaremos un **taladro** en la caja. Usaremos el cilindro como **broca de la taladradora** y la **operación de diferencia** para restárselo a la caja

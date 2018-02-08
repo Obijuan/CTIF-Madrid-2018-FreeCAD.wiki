@@ -133,10 +133,12 @@ Modificar el portapendrive anterior para que los lados derecho e izquierdo esté
 
 * Hacer el anillo de diablillo
 
-### Ejercicio: Moneda space-invaders
-
 # Repeticiones
 
+* Mostrar cómo repetir objetos: Draft/array
+* Ejemplo: Pieza de mecano de 10 taladros
+* Ejemplo: Pieza de mecano de 2x10 taladros
+* Ejercicio: Pieza de Lego de 5x10 tetones
 
 
 

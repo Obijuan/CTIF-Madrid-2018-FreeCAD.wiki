@@ -1,5 +1,12 @@
 # Empezamos
 
+## Repositorios de piezas en 3D
+
+* [Thinguiverse](https://www.thingiverse.com/) (Makerbot) 
+* [Youmagine](https://www.youmagine.com/) (Ultimaker)
+* [Piezas de Obijuan en Github](https://github.com/Obijuan/3D-parts/wiki)
+
+## Qué se ha cocido en FreeCAD desde la última sesión
 * [Repo de FreeCAD en Github](https://github.com/FreeCAD/FreeCAD)
 
 # Configuración

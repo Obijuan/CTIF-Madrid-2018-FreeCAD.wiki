@@ -1,5 +1,7 @@
 # Empezamos
 
+Vamos a ver qué cosas de impresión 3D hay por ahí...
+
 ## Repositorios de piezas en 3D
 
 * [Thinguiverse](https://www.thingiverse.com/) (Makerbot) 

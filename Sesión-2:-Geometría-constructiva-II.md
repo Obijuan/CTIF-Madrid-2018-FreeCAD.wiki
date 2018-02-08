@@ -79,6 +79,8 @@ Hacer una pieza de lego de 6 tetones
 
 Usando cubos de 10mm para representar pixeles, diseñaremos la moneda del mítico juego Space Invaders
 
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-2/space%20invader%20snip.PNG)
+
 # Operación de Diferencia
 
 Realizaremos un **taladro** en la caja. Usaremos el cilindro como **broca de la taladradora** y la **operación de diferencia** para restárselo a la caja

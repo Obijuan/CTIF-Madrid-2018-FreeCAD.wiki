@@ -12,4 +12,22 @@ Calentando motores...
 * [La historia del escaneo 3D del busto de Nefertiti](https://es.gizmodo.com/la-increible-historia-de-los-artistas-que-robaron-el-1763523097)
 * [Nefertiti Low Poly](https://www.thingiverse.com/thing:1377571) (thingiverse)
 
+# Cajón de sastre
 
+En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para abordarlos todos en profundidad, pero aquí os daré algunas guías para que podáis investigar vosotros
+
+* STL
+
+* Formatos de importación exportación
+
+* STE
+
+* Pirámides
+
+* Colocación de objetos
+
+* SVG
+
+* Letras
+
+## PCBPrints

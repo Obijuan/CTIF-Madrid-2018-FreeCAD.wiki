@@ -50,7 +50,9 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Copiar cubo
 * Mover cubo a diferentes posiciones
 * Restricción de pertenencia a plano
-* Teselar el plano con los cubos, haciendo una figura
+* Hacer nuestras iniciales, con cubos
+* Importante: guardar el fichero antes de empezar: Estamos trabajanco con una versión "inestable" de Freecad
+
 
 ### TODO
 

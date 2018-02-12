@@ -16,11 +16,14 @@ Calentando motores...
 
 En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para abordarlos todos en profundidad, pero aquí os daré algunas guías para que podáis investigar vosotros
 
-* STL
+## Importando y manipulando ficheros STL
+
+
+### TODO
 
 * Formatos de importación exportación
 
-* STE
+* STEP
 
 * Pirámides
 

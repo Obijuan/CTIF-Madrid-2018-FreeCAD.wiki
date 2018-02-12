@@ -55,12 +55,11 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * **Ejercicio**: Hacer la torre del juego Qbert, de 3 niveles
 * Colocar un cilincro en la parte superior de la torre: Ejemplo de restricción de centro
 
-### TODO
+### Recapitulando: Formas de mover un objeto
 
-* Pirámides
+* Haciendo doble click en nombre objeto: movemos con las flechas 3D
+* En las propiedades del objeto
+* Usando el módulo draft (precisión)
 
-* SVG
+### Importando ficheros SVG
 
-* Letras
-
-## PCBPrints

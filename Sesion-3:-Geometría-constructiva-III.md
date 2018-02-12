@@ -40,8 +40,12 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 
 ## Colocando objetos: Introducción al módulo DRAFT
 
+* Desde Part colocamos un Cubo. Cambiamos dimensiones a 50x50x20 por ejemplo
 * Nos vamos al escenario Draft
 * Nos aparecerá una rejilla (se abre automáticamente)
+* Colocar rejilla en xy
+* Seleccionar las restricciones: Candado.  Dejar activas: extremos y rejilla
+
 
 ### TODO
 

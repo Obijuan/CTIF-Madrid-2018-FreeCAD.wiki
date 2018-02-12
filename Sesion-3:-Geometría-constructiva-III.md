@@ -23,14 +23,15 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Desde Parts: Seleccionar STL: Pieza/Crear forma de malla
 * Pieza/Refinar la forma
 * Pieza/convertir a Sólido
+* Añadir una peana (200x200x10)
+* Hacer un taladro con cilindro en eje x (r=10, h=300)
+* Exportar a fichero STL
+* Abrir con blender (File/import/stl)
+* Manipular con blender
 
-
+## Formato step
 
 ### TODO
-
-* Formatos de importación exportación
-
-* STEP
 
 * Pirámides
 

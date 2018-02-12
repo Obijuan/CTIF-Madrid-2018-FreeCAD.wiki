@@ -20,7 +20,10 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 
 * Abrir la nefertiti "Low-poly"
 * Está en STL. No se puede manipular tal cual. FreeCAD no permite manipular nubes de puntos
-* Desde Parts: Seleccionar STL: Crear forma de malla
+* Desde Parts: Seleccionar STL: Pieza/Crear forma de malla
+* Pieza/Refinar la forma
+* Pieza/convertir a Sólido
+
 
 
 ### TODO

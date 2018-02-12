@@ -50,9 +50,10 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Copiar cubo
 * Mover cubo a diferentes posiciones
 * Restricción de pertenencia a plano
-* Hacer nuestras iniciales, con cubos
+* **Ejercicio**: Hacer nuestras iniciales, con cubos
 * Importante: guardar el fichero antes de empezar: Estamos trabajanco con una versión "inestable" de Freecad
-
+* **Ejercicio**: Hacer la torre del juego Qbert, de 3 niveles
+* Colocar un cilincro en la parte superior de la torre: Ejemplo de restricción de centro
 
 ### TODO
 

@@ -31,6 +31,9 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 
 ## Formato step
 
+* Formato muy común para intercambio de modelos 3D entre diferentes aplicaciones de modelado 3D industrial
+* [Página de Digi-key](https://www.digikey.com/en/resources/3d-models)
+
 ### TODO
 
 * Pirámides

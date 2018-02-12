@@ -38,11 +38,11 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Abrilo en Freecad con Archivo/abrir
 * Jugar con él
 
+## Colocando objetos: Introducción al módulo DRAFT
+
 ### TODO
 
 * Pirámides
-
-* Colocación de objetos
 
 * SVG
 

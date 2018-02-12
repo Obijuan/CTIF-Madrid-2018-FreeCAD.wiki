@@ -47,6 +47,8 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Seleccionar las restricciones: Candado.  Dejar activas: extremos y rejilla
 * Tirar líneas en la rejilla
 * Tirar líneas a extremos de otras líneas y a los extremos de las líneas del cubo
+* Copiar cubo
+* Mover cubo a diferentes posiciones
 
 ### TODO
 

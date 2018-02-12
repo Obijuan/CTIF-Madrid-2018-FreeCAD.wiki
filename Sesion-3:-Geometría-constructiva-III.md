@@ -40,6 +40,9 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 
 ## Colocando objetos: Introducción al módulo DRAFT
 
+* Nos vamos al escenario Draft
+* Nos aparecerá una rejilla (se abre automáticamente)
+
 ### TODO
 
 * Pirámides

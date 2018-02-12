@@ -33,6 +33,10 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 
 * Formato muy común para intercambio de modelos 3D entre diferentes aplicaciones de modelado 3D industrial
 * [Página de Digi-key](https://www.digikey.com/en/resources/3d-models)
+* Seleccionar por ejemplo 3M/USB,DVI,HDMI/Part number/mfg-cadmodels
+* Bajar fichero en formato step: [3E206-0100KV_step.zip](http://multimedia.3m.com/mws/media/575764O/3e206-0100kv-3d-step-rev-01.zip&fn=3E206-0100KV_step.zip)
+* Abrilo en Freecad con Archivo/abrir
+* Jugar con él
 
 ### TODO
 

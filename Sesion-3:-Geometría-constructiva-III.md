@@ -49,6 +49,8 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Tirar líneas a extremos de otras líneas y a los extremos de las líneas del cubo
 * Copiar cubo
 * Mover cubo a diferentes posiciones
+* Restricción de pertenencia a plano
+* Teselar el plano con los cubos, haciendo una figura
 
 ### TODO
 

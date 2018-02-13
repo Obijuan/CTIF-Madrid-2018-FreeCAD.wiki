@@ -62,4 +62,10 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Usando el módulo draft (precisión)
 
 ### Importando ficheros SVG
+* Instalar Inkscape (si no está ya)
+* Abrir inkscape
+* Hacer un dibujo simple con líneas
+* Establecer las dimensiones
+* Ajustar tamaño de pagina (File/Document properties (shift+ctrl+D)) (Resize page to drawing or selection)
+* Grabar a svg
 

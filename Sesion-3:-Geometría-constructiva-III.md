@@ -80,4 +80,6 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * **Ejercicio 2**: Gato/conejo
 * **Ejercicio 3**: Corazón san Valentín
 
+* Ejemplo: Vectorización de una imagen. Like!
+
 

@@ -89,6 +89,8 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * **Ejercicio**: Corazón de San Valentín personalizado con nombre
 * **Ejercicio**: Llavero con nombre
 
+## Ejercicios libres para practicar
 
+* ¿Qué quieres diseñar? (usando lo que hemos visto?)
 
 

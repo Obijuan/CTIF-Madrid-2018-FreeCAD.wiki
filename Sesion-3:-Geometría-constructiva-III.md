@@ -71,4 +71,13 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Ver SVG en navegador
 * SVG vs png (Vectorial vs pixelado)
 * Abrir en FreeCAD (SVG as geometry)
+* Extruir objeto. ¡Listo!
+
+* Ejemplo 2: Curvas en Inkscape. ¡Practicar!
+* Primera forma: puntos y luego suavizar
+* Segunda forma: Modo pro
+* **Ejercicio 1**: Pétalo flor
+* **Ejercicio 2**: Gato/conejo
+* **Ejercicio 3**: Corazón san Valentín
+
 

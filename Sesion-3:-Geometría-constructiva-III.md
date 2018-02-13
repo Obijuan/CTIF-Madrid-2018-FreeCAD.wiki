@@ -68,4 +68,5 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * Establecer las dimensiones
 * Ajustar tamaño de pagina (File/Document properties (shift+ctrl+D)) (Resize page to drawing or selection)
 * Grabar a svg
+* Abrir en FreeCAD (SVG as geometry)
 

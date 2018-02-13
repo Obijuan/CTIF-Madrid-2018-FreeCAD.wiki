@@ -81,13 +81,13 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * **Ejercicio 3**: Corazón san Valentín
 
 * Ejemplo: Vectorización de una imagen. Like!
-* Ejercicio: Buscar y vectorizar imágenes (mejor en B/N)
+* **Ejercicio**: Buscar y vectorizar imágenes (mejor en B/N)
 
 ## Metiendo Texto!
 
 * Aprender a poner texto
-* Corazón de San Valentín personalizado con nombre
-* Llavero con nombre
+* **Ejercicio**: Corazón de San Valentín personalizado con nombre
+* **Ejercicio**: Llavero con nombre
 
 
 

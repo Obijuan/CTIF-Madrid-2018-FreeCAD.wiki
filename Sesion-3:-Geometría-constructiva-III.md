@@ -89,6 +89,11 @@ En la sesión 2 me prengutásteis por mucho temas. No tenemos tiempo para aborda
 * **Ejercicio**: Corazón de San Valentín personalizado con nombre
 * **Ejercicio**: Llavero con nombre
 
+## Calcando
+
+Una técnica muy usada para los que no sabemos dibujar, es calcar, igual que cuando estábamos en el colegio.
+Como ejemplo vamos a hacernos una foto de perfil y calcaremos nuestro contorno con Inkscape. Luego lo importamos en Freecad y creamos una moneda con nuestro perfil en relieve :-)
+
 ## Ejercicios libres para practicar
 
 * ¿Qué quieres diseñar? (usando lo que hemos visto?)

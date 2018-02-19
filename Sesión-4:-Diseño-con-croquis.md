@@ -1,4 +1,4 @@
->  # Diseño a partir de ficheros SVG
+# Diseño a partir de ficheros SVG
 
 Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la extrusión de diseños hechos en formato SVG, con Inkscape
 

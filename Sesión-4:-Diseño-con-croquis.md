@@ -11,3 +11,18 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 * Usaremos esta imagen de prueba
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-4/01-1-llave-basica.png)
+
+* Abrimos Inkscape
+* Añadimos la imagen
+* Bloqueamos la capa
+* Creamos una capa nueva encima
+* Empezamos a "calcar", tirando rectas
+* Guardamos en un fichero nuevo (llave2.svg) solo el dibujo (sin imagen)
+* Creamos un rectángulo de 30x60mm
+* Escalamos la llave y lo metemos dentro del rectángulo "más o menos"
+* Guardamos el fichero svg
+* Lo importamos en Inkscape
+* Extruimos sus partes
+* Realizamos operaciones booleanas para crear la llave final
+
+

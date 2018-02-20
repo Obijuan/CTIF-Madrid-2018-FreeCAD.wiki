@@ -147,4 +147,4 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 * Idea: Filosofia de diseño. Como vamos de lo general a lo detallado, añadiendo restricciones
 * RESTRICCIONES AUTOMATICAS ACTIVADAS
 
-
+## Ejercicio: Soporte del móvil usando croquis

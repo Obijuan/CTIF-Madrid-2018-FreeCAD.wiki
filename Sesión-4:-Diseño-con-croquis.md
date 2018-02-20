@@ -79,3 +79,14 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 * Podemos mover los puntos
 * Cerramos
 * operación de extrusión
+
+* Croquis en el plano xz
+* Extrusión
+* Croquis en el plano zy
+* Extruión
+
+* Vaciados
+* Colocando un plano de referencia
+* vaciado y extrusion en ese plano
+* Edición de los bocetos del croquis
+* Idea de cuepo: un objeto solido formado por la unión de cosas hechas con croquis

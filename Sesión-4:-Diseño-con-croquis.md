@@ -59,3 +59,6 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-4/05-1-mapa-espana.jpg)
 
+# Diseño con Croquis
+
+

@@ -147,7 +147,9 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 * Idea: Filosofia de diseño. Como vamos de lo general a lo detallado, añadiendo restricciones
 * RESTRICCIONES AUTOMATICAS ACTIVADAS
 
+![](https://github.com/Obijuan/mycourses/raw/master/2017-01-10-CTIF-Madrid-FreeCAD/sesion-4/08-02-viga-H.png)
+
 ## Ejercicio: Soporte del móvil usando croquis
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-01-10-CTIF-Madrid-FreeCAD/sesion-4/08-02-viga-H.png)
+
 

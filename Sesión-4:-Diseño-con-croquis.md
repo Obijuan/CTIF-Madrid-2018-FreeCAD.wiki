@@ -131,19 +131,20 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 * **Ejercicio**: Hacer el mismo rectángulo anterior, desde 0 pero usando la multilinea
 
 ## Aplicando restriciones: III
-5) Haremos un cuadrado, pero usando la herramienta de rectángulos
-  -Fijarse en que ya aparecen las restricciones
-  -Quitar una arista
-  -Volver a añadirla
-  -Añadimos las cotas verticales y horizontales
-  -Quitar una cota
-  -RESTRICCION DE IGUALDAD!!!! ---> Cuadrados!!!
-  -Añadimos la posición de un vértice, pero MEDIANTE COTAS
 
-6) Practicando: Hacer el cuadrado, a partir de la herramienta de rectángulos
+* Haremos un cuadrado, pero usando la herramienta de rectángulos
+* Fijarse en que ya aparecen las restricciones
+* Quitar una arista
+* Volver a añadirla
+* Añadimos las cotas verticales y horizontales
+* Quitar una cota
+* RESTRICCION DE IGUALDAD!!!! ---> Cuadrados!!!
+* Añadimos la posición de un vértice, pero MEDIANTE COTAS
 
-7) Ejemplo de la viga en H. Idea: Filosofia de diseño. Como vamos de lo
-   general a lo detallado, añadiendo restricciones
-   RESTRICCIONES AUTOMATICAS ACTIVADAS
+* **Ejercicio**: Hacer el cuadrado, a partir de la herramienta de rectángulos
 
-8) EJERCICIO: que hagan la viga ellos
+## Ejemplo: Viga en H
+* Idea: Filosofia de diseño. Como vamos de lo general a lo detallado, añadiendo restricciones
+* RESTRICCIONES AUTOMATICAS ACTIVADAS
+
+

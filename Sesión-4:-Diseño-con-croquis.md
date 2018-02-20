@@ -55,5 +55,7 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 
 ### Ejemplo 2: Mapa de españa
 
+* Para simplificar, nos quedaremos sólo con el contorno de la península
+
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-4/05-1-mapa-espana.jpg)
 

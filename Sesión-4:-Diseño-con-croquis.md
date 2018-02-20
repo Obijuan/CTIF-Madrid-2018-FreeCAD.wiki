@@ -66,7 +66,16 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 
 ## Un paseo rápido por los croquis
 
+* NO activar la cruz de los ejes
 * Nos vamos al módulo part design
 * Creamos un cuerpo
 * Seleccionamos el plano base (xy)
-
+* Importante: con la lupa volvemos a la vista vertical croquis
+* Hacemos una polilínea (sin restricciones)
+* Cerramos croquis
+* Vemos los planos de referencia
+* Se pueden ocultar partes, como cualquier otro objeto
+* Pinchando en el croquis volvemos al modo edición
+* Podemos mover los puntos
+* Cerramos
+* operación de extrusión

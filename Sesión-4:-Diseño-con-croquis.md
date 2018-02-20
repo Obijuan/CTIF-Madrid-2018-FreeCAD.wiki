@@ -27,3 +27,17 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 
 ### Ejercicio 2: Moneda con nuestro perfil
 
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-4/03-5-perfil-mejorado.png)
+
+* Nos hacemos una foto con el móvil
+* La importamos con el inkscape
+* La calcamos
+* La guardamos en otro fichero, sin la foto
+* La reducimos de tamaño
+* Importamos en Freecad
+* Extruimos
+* Construimos la moneda
+
+* Ejemplo: Moneda con perfil mejorado
+
+

@@ -64,4 +64,9 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 
 # Diseño con Croquis
 
+## Un paseo rápido por los croquis
+
+* Nos vamos al módulo part design
+* Creamos un cuerpo
+* Seleccionamos el plano base (xy)
 

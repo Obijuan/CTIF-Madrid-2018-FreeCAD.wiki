@@ -148,3 +148,6 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 * RESTRICCIONES AUTOMATICAS ACTIVADAS
 
 ## Ejercicio: Soporte del móvil usando croquis
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-01-10-CTIF-Madrid-FreeCAD/sesion-4/08-02-viga-H.png)
+

@@ -36,6 +36,10 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 * La reducimos de tamaño
 * Importamos en Freecad
 * Extruimos
+* Puede ocurrir que nos de un error y no sepa extruir
+* Desde Draft: Descomponemos la figura (flecha abajo)
+* Desde Draft: La volvemos a componer (flecha arriba)
+* Extruimos
 * Construimos la moneda
 
 * **Ejemplo**: Moneda con perfil mejorado
@@ -43,10 +47,13 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 ## Vectorizando imágenes
 
 * Con Inkscape podemos vectorizar imágenes automáticamente, sin tener que calcarlas a mano
+* Esto lo hacemos con la opción path/trace bitmap
 
 ### Ejemplo 1: Like!
 
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-4/04-2-like.jpg)
+
 ### Ejemplo 2: Mapa de españa
 
-
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-4/05-1-mapa-espana.jpg)
 

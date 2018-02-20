@@ -38,6 +38,6 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 * Extruimos
 * Construimos la moneda
 
-* Ejemplo: Moneda con perfil mejorado
+* **Ejemplo**: Moneda con perfil mejorado
 
 

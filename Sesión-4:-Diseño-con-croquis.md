@@ -40,4 +40,13 @@ Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la e
 
 * **Ejemplo**: Moneda con perfil mejorado
 
+## Vectorizando imágenes
+
+* Con Inkscape podemos vectorizar imágenes automáticamente, sin tener que calcarlas a mano
+
+### Ejemplo 1: Like!
+
+### Ejemplo 2: Mapa de españa
+
+
 

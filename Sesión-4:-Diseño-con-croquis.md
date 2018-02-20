@@ -1,3 +1,6 @@
+# Qué se ha cocido en FreeCAD desde la última sesión
+* [Repo de FreeCAD en Github](https://github.com/FreeCAD/FreeCAD)
+
 # Diseño a partir de ficheros SVG
 
 Continuamos donde lo dejamos el día pasado: vamos a seguir practicando con la extrusión de diseños hechos en formato SVG, con Inkscape

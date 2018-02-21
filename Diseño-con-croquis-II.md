@@ -1,3 +1,5 @@
+* Nota para el profesor: **Activar Keymon!**
+
 # Elementos básicos y restricciones
 
 * Creamos un croquis nuevo: Part Design --> Body --> crear croquis
@@ -82,6 +84,12 @@
 
 * Por último lo extruimos. Por ejemplo 10mm
 * **Ejercicio 1**: Hacer el Monolito de 2001 Odisea del espacio mediante la extrusión de un croquis. USANDO SOLO LÍNEAS y las restricciones que hemos visto hasta ahora. Dimensiones: 10x40x90
+
+## Polilínea
+
+* Creamos un boceto nuevo
+* Tiramos una polilínea con 2 líneas
+* Le damos al botón derecho
 
 # Rectángulo con Polilínea
 

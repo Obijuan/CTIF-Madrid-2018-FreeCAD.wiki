@@ -1,6 +1,17 @@
-# Elementos básicos y restricciones
+# Elementos básicos y restriccione
 
- 
+* Creamos un croquis nuevo: Part Design --> Body --> crear croquis
+* Deshabilitar las **restricciones automáticas** 
+
+## Puntos
+
+* Colocar un **punto**. Salimos del modo "Puntos" con el botón derecho del ratón o la tecla ESC
+* Observamos que hay un "punto" rojo en pantalla. También en la parte izquierda
+* Ponemos más puntos
+* Los seleccionamos directamente con el botón izquierdo del ratón. Las selecciones se acumulan 
+* Con **SUPR** los borramos
+* Con botón izquierdo podemos sacar una ventana para **selección múltiple**
+
 
 
 

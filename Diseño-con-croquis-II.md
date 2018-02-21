@@ -147,11 +147,11 @@
 * **Tiene 4 grados** de libertad: falta por especificar su altura, anchura y posición (x,y)
 * Podemos trabajar con él igual que si lo hubiésemos hecho con la polilínea: elimar aristas, restricciones, etc...
 
-* **Ejercicio**: Viga en H
+* **Ejercicio 2**: Dibujar esta viga en H, Usando una polilínea con restricciones automáticas. Añadir restricciones de igualdad y cotas
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-01-10-CTIF-Madrid-FreeCAD/sesion-4/08-02-viga-H.png)
 
-## Ejercicio: Soporte del móvil usando croquis
+* **Ejercicio 3**: Soporte del móvil usando croquis
 
 
 

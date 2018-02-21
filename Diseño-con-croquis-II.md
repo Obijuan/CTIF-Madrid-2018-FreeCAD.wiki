@@ -11,6 +11,12 @@
 * Los seleccionamos directamente con el botón izquierdo del ratón. Las selecciones se acumulan 
 * Con **SUPR** los borramos
 * Con botón izquierdo podemos sacar una ventana para **selección múltiple**
+* Dejamos sólo 1 punto
+* **Grados de libertad**: 2
+* Borramos
+
+## Líneas
+
 
 
 

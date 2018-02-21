@@ -45,6 +45,13 @@
 
 ## Restricción de horizontalidad
 
+* La aplicamos a la linea inferior. Queda paralela al eje x (rojo)
+* Aparece en la izquierda, y también sobre la línea
+* **Grados de libertad: 7**
+* La eliminamos para ver cómo se hace
+* La volvemos a poner
+
+
 
 
 ## Aplicando restricciones. Rectángulo extruido

@@ -74,7 +74,8 @@
 * El objeto ahora se puede mover y no cambia su forma
 * Para posicionarlo: Elegimos un vértice y lo fijamos al origen con una restricción de coincidencia
 * Ahora El rectángulo se pone verde: TODOS los grados de libertad están fijados!
-
+* Eliminamos esta última restricción
+* Fijamos las distancias horizontales y verticales para que el vértice de la esquina inferior izquierda se sitúe en la posición 20, 30 por ejemplo
 
 
 

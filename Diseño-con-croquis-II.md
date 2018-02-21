@@ -140,7 +140,7 @@
 * Y jugamos con el objeto
 * Probar a añadir más aristas
 
-# Rectángulo
+## Rectángulo
 
 * Crearemos un croquis rectangular usando la **herramienta del rectángulo**
 * Nos aparece un rectángulo con las restricciones que ya conocemos

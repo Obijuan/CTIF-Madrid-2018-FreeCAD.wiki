@@ -40,6 +40,7 @@
 * La aplicamos y la eliminamoms
 * Ponemos 2 líneas más
 * Aplicamos las restricciones de coincidencia para crear un **polígono de 4 lados**
+* **Grados de libertad: 8**
 
 
 

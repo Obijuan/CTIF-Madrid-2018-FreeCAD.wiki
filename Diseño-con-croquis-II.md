@@ -36,7 +36,7 @@
 * Aplicamos **restricción de coincidencia** --> Bajamos 6 grados de libertad
 * Restricción aparece en la parte izquierda
 * La podemos eliminar: bien pinchando en la restricción izquierda y dándole a SUPR. O Bien en el punto y pulsado SUPR
-* El origen es un punto fijo sobre el que podemos aplicar esta restricciones
+* El **origen** es un punto fijo sobre el que podemos aplicar esta restricciones
 * La aplicamos y la eliminamoms
 * Ponemos 2 líneas más
 * Aplicamos las restricciones de coincidencia para crear un **polígono de 4 lados**

@@ -20,7 +20,10 @@
 * Entramos en modo lína
 * Colocamos una
 * Terminamos dando al botón derecho o con ESC
-
+* Movemos un punto de la línea
+* Movemos el otro
+* Movemos los dos puntos (movimiento de líne)
+* Líneas: Son objetos propios (incluyen los puntos extremos)
 
 
 

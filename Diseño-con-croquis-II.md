@@ -53,6 +53,11 @@
 * Ponemos restricción de horizontalidad a la linea superior
 * **Grados de libertad: 6**
 
+## Restricción de verticalidad
+* Hacemos lo mismo pero con la arista derecha y la restriccion de verticalidad
+* **Grados de libertad: 5**
+* La linea derecha forma un ángulo recto con la inferior y con la superior
+
 
 
 

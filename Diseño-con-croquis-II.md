@@ -27,6 +27,12 @@
 * Con 1 línea: Tenemos **4 grados de libertad**
 * Borrar línea: Seleccionamos y le damos a SUPR
 
+## Restricción de coincidencia
+
+* Ponemos dos líneas
+* Hay 8 grados de libertad
+* Seleccionamos 2 puntos, uno de cada línea
+* Aplicamos **restricción de coincidencia** --> Bajamos 6 grados de libertad
 
 
 

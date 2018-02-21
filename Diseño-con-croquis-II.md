@@ -80,7 +80,7 @@
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-01.png)
 
-
+* Por último lo extruimos. Por ejemplo 10mm
 
 
 

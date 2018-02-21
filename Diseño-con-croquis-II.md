@@ -100,7 +100,13 @@
 ## Restricción de igualdad
 
 * Ponemos restricciones de verticalidad y horizontalidad
-* Añadimos restriccción de igualdad
+* Añadimos **restriccción de igualdad** entre un vértice horizotal y uno vertical
+* Fijar uno de los vértices al origen
+* **¡Tenemos un cuadrado!**
+
+
+
+
 
 
 

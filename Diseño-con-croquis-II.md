@@ -62,6 +62,17 @@
 
 ## Restricciones: Distancia horizontal y vertical
 
+* Fijamos la distancia de la arista inferior: 100mm
+* Nos aparece en la izquierda
+* Podemos mover la cota, para colocarla donde queramos
+* Podemos ocultarla
+* Podemos borrarla (SUPR)
+* Podemos modificar su valor con doble click
+
+
+
+
+
 
 ## Aplicando restricciones. Rectángulo extruido
 

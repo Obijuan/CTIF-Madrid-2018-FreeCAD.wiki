@@ -24,6 +24,7 @@
 * Movemos el otro
 * Movemos los dos puntos (movimiento de líne)
 * Líneas: Son objetos propios (incluyen los puntos extremos)
+* Con 1 línea: Tenemos **4 grados de libertad**
 
 
 

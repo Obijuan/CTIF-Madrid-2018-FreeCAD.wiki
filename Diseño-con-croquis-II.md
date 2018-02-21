@@ -97,6 +97,16 @@
 * Borramos todo y hacemos un **contorno cerrado, de 4 lados**
 * Aplicamos **restricción de coincidencia** para cerrarlo
 
+## Restricciones automáticas
+
+* Activamos las restricciones automáticas (parte de la izquierda)
+* Creamos un croquis nuevo
+* Empezamos la polilínea. Vamos a hacer un **rectángulo** en sentido horario
+* Tiramos una línea horizontal. La ponemos horizontal "a ojo" hasta que veamos que automáticamente nos aparece la restricción de horizontalidad.
+* Tiramos la vertical y hacemos lo mismo: la bajamos a ojo hasta que se active restricción de verticalidad
+* Luego a la izquierda y luego arriba
+* Cerramos poniendo el punto final sobre el inicial y comprobando que se activa la restricción de coincidencia
+
 ## Restricción de igualdad
 
 * Ponemos restricciones de verticalidad y horizontalidad
@@ -110,8 +120,7 @@
 
 ## Restricciones automáticas
 
-* Activamos las restricciones automáticas (parte de la izquierda)
-* Creamos un croquis nuevo
+
 
 
 

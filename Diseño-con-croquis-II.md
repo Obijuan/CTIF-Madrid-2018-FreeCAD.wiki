@@ -90,7 +90,15 @@
 
 * Creamos un boceto nuevo
 * Tiramos una polilínea con 2 líneas
-* Le damos al botón derecho
+* Le damos al botón derecho para dejar de tirar líneas. PERO seguimos en modo polilínea. Podemos tirar otras polilíneas. Le volvemos a dar al botón derecho para salir del modo polilíneas
+* Observamos que se han creado dos líneas y 1 restricción de coincidencia: igual que si lo hubiésemos hecho sólo con líneas
+* Tiramos varias polilíneas para practicar
+* Borramos todo y hacemos un **contorno cerrado, de 4 lados**
+* Aplicamos **restricción de coincidencia** para cerrarlo
+
+## Restricción de igualdad
+
+
 
 # Rectángulo con Polilínea
 

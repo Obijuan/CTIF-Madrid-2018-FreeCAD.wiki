@@ -17,6 +17,9 @@
 
 ## Líneas
 
+* Entramos en modo lína
+* Colocamos una
+* Terminamos dando al botón derecho o con ESC
 
 
 

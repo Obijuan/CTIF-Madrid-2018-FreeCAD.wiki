@@ -133,6 +133,18 @@
 
 * **Ejemplo**: Vamos a añadir una arista nueva al croquis, para que sea un pentágono (no regular)
 * Ponemos modo de alhambres para ver mejor el croquis
+* Eliminamos una de las aristas
+* Con la polilínea creamos 2 aristas para cerrar el croquis
+* Ponemos el modo "como es" para ver el nuevo objeto
+* Quitamos todas las restricciones de verticalidad y horizontalidad
+* Y jugamos con el objeto
+* Probar a añadir más aristas
+
+# Rectángulo
+
+* Crearemos un croquis rectangular usando la **herramienta del rectángulo**
+
+
  
 
 
@@ -143,27 +155,7 @@
 
 
 
-## Aplicando restricciones II
-* Repetimos el mismo rectángulo, pero con MULTILINEA: Normalmente los contornos cerrados siempre los hacemos con multilinea
-* Hacemos una multilinea cerrada
-* Observamos que han aparecido restricciones de coincidencia en los puntos
-* En cualquier momento las podemos quitar
-* Añadimos las restricciones de verticalidad y horizontalidad
-* Añadimos las cotas verticales y horizontales
-* Fijamos la posición de un vértice
 
-* **Ejercicio**: Hacer el mismo rectángulo anterior, desde 0 pero usando la multilinea
-
-## Aplicando restriciones: III
-
-* Haremos un cuadrado, pero usando la herramienta de rectángulos
-* Fijarse en que ya aparecen las restricciones
-* Quitar una arista
-* Volver a añadirla
-* Añadimos las cotas verticales y horizontales
-* Quitar una cota
-* RESTRICCION DE IGUALDAD!!!! ---> Cuadrados!!!
-* Añadimos la posición de un vértice, pero MEDIANTE COTAS
 
 * **Ejercicio**: Hacer el cuadrado, a partir de la herramienta de rectángulos
 

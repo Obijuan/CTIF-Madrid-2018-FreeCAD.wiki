@@ -1,7 +1,8 @@
-* Nota para el profesor: **Activar Keymon!**
+
 
 # Elementos básicos y restricciones
 
+* Nota para el profesor: **Activar Keymon!**
 * Creamos un croquis nuevo: Part Design --> Body --> crear croquis
 * Deshabilitar las **restricciones automáticas** 
 

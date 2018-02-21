@@ -81,37 +81,7 @@
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-01.png)
 
 * Por último lo extruimos. Por ejemplo 10mm
-
-
-
-
-## Aplicando restricciones. Rectángulo extruido
-
-* IMPORTANTE: quitar las RESTRICCIONES AUTOMATICAS
-* 4 lineas separadas
-* Tota 8 puntos. Cada punto 2 coordenadas 8x2 = 16. Tenemos que establecer
-*  16 valores para dejar fijada nuestro objeto
-*  Partimos de lo más general: Cualquier cosa con 4 líneas
-* Restriccion 1: Coincidencia de puntos
-* Quitar restricción y volver a poner
-* Contorno cerrado de 4 lados: Genérico: incluye todos las posibles figuras
-*  con 4 lados.  4x2 = 8 grados de libertad
-* Restricción 2: Horizontalidad
-* Quitar y volver a poner
-* Ahora tenemos todas las figuras de 4 lados con dos lados paralelos
-* 6 grados de libertad
-* Restricción 3: Verticalidad
-* Quitar y volver a poner
-* Ya tenemos todos los posibles rectángulos 4 grados de libertad. Todavía
-* hay infinitos
-* Restricción 4: Cota horizontal
-* Quitar y volver a poner: 3 grados libertad
-* Restricción 5: Cota vertical
-* Quitar y volver a poner: 2 grados libertad: posicion
-* Restricción 6: Fijar coordenadas de un vértice. Verde. Listo!
-* CUIDADO: Restricciones redundantes!!!!!!!!!!!!
-
-* **Ejercicio**: Hacer el rectángulo de 40 x 30 DESDE 0, a partir de líneas
+* **Ejercicio 1**: Hacer el Monolito de 2001 Odisea del espacio mediante la extrusión de un croquis. USANDO SOLO LÍNEAS y las restricciones que hemos visto hasta ahora. Dimensiones: 10x40x90
 
 ## Aplicando restricciones II
 * Repetimos el mismo rectángulo, pero con MULTILINEA: Normalmente los contornos cerrados siempre los hacemos con multilinea

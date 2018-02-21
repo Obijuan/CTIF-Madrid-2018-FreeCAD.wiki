@@ -57,7 +57,8 @@
 * Hacemos lo mismo pero con la arista derecha y la restriccion de verticalidad
 * **Grados de libertad: 5**
 * La linea derecha forma un ángulo recto con la inferior y con la superior
-
+* Ponemos la restricción de verticalidad a la arista izquierda
+* **Grados de libertad: 4**: Altura, anchura y posición de un vértice
 
 
 

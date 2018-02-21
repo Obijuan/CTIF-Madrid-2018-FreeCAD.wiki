@@ -1,1 +1,68 @@
-TODO
+# Elementos básicos y restricciones
+
+ 
+
+
+
+## Aplicando restricciones. Rectángulo extruido
+
+* IMPORTANTE: quitar las RESTRICCIONES AUTOMATICAS
+* 4 lineas separadas
+* Tota 8 puntos. Cada punto 2 coordenadas 8x2 = 16. Tenemos que establecer
+*  16 valores para dejar fijada nuestro objeto
+*  Partimos de lo más general: Cualquier cosa con 4 líneas
+* Restriccion 1: Coincidencia de puntos
+* Quitar restricción y volver a poner
+* Contorno cerrado de 4 lados: Genérico: incluye todos las posibles figuras
+*  con 4 lados.  4x2 = 8 grados de libertad
+* Restricción 2: Horizontalidad
+* Quitar y volver a poner
+* Ahora tenemos todas las figuras de 4 lados con dos lados paralelos
+* 6 grados de libertad
+* Restricción 3: Verticalidad
+* Quitar y volver a poner
+* Ya tenemos todos los posibles rectángulos 4 grados de libertad. Todavía
+* hay infinitos
+* Restricción 4: Cota horizontal
+* Quitar y volver a poner: 3 grados libertad
+* Restricción 5: Cota vertical
+* Quitar y volver a poner: 2 grados libertad: posicion
+* Restricción 6: Fijar coordenadas de un vértice. Verde. Listo!
+* CUIDADO: Restricciones redundantes!!!!!!!!!!!!
+
+* **Ejercicio**: Hacer el rectángulo de 40 x 30 DESDE 0, a partir de líneas
+
+## Aplicando restricciones II
+* Repetimos el mismo rectángulo, pero con MULTILINEA: Normalmente los contornos cerrados siempre los hacemos con multilinea
+* Hacemos una multilinea cerrada
+* Observamos que han aparecido restricciones de coincidencia en los puntos
+* En cualquier momento las podemos quitar
+* Añadimos las restricciones de verticalidad y horizontalidad
+* Añadimos las cotas verticales y horizontales
+* Fijamos la posición de un vértice
+
+* **Ejercicio**: Hacer el mismo rectángulo anterior, desde 0 pero usando la multilinea
+
+## Aplicando restriciones: III
+
+* Haremos un cuadrado, pero usando la herramienta de rectángulos
+* Fijarse en que ya aparecen las restricciones
+* Quitar una arista
+* Volver a añadirla
+* Añadimos las cotas verticales y horizontales
+* Quitar una cota
+* RESTRICCION DE IGUALDAD!!!! ---> Cuadrados!!!
+* Añadimos la posición de un vértice, pero MEDIANTE COTAS
+
+* **Ejercicio**: Hacer el cuadrado, a partir de la herramienta de rectángulos
+
+## Ejemplo: Viga en H
+* Idea: Filosofia de diseño. Como vamos de lo general a lo detallado, añadiendo restricciones
+* RESTRICCIONES AUTOMATICAS ACTIVADAS
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-01-10-CTIF-Madrid-FreeCAD/sesion-4/08-02-viga-H.png)
+
+## Ejercicio: Soporte del móvil usando croquis
+
+
+

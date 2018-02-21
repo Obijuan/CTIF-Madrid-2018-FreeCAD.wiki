@@ -50,6 +50,8 @@
 * **Grados de libertad: 7**
 * La eliminamos para ver cómo se hace
 * La volvemos a poner
+* Ponemos restricción de horizontalidad a la linea superior
+* **Grados de libertad: 6**
 
 
 

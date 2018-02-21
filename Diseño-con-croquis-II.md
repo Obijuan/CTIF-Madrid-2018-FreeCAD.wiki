@@ -1,4 +1,4 @@
-# Elementos básicos y restriccione
+# Elementos básicos y restricciones
 
 * Creamos un croquis nuevo: Part Design --> Body --> crear croquis
 * Deshabilitar las **restricciones automáticas** 

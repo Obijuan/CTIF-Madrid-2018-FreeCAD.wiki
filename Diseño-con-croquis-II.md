@@ -68,6 +68,9 @@
 * Podemos ocultarla
 * Podemos borrarla (SUPR)
 * Podemos modificar su valor con doble click
+* Fijar la distancia de alguna de las aristas verticales: 60mm
+* Podemos ver sólo las cotas (Filtro de la parte izquierda: Datos de referencia)
+
 
 
 

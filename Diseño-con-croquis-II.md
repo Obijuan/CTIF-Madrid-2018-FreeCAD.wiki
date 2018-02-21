@@ -60,6 +60,7 @@
 * Ponemos la restricción de verticalidad a la arista izquierda
 * **Grados de libertad: 4**: Altura, anchura y posición de un vértice
 
+## Restricciones: Distancia horizontal y vertical
 
 
 ## Aplicando restricciones. Rectángulo extruido

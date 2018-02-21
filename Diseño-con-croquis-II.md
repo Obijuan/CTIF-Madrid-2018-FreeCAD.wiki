@@ -78,7 +78,7 @@
 * Fijamos las distancias horizontales y verticales para que el vértice de la esquina inferior izquierda se sitúe en la posición 20, 30 por ejemplo
 * Tendremos una cosa como esta:
 
-
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-01.png)
 
 
 

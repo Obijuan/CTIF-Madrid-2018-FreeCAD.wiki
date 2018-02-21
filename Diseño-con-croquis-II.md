@@ -41,6 +41,9 @@
 * Ponemos 2 líneas más
 * Aplicamos las restricciones de coincidencia para crear un **polígono de 4 lados**
 * **Grados de libertad: 8**
+* Lo convertiremos en un rectángulo aplicando más restricciones
+
+## Restricción de horizontalidad
 
 
 

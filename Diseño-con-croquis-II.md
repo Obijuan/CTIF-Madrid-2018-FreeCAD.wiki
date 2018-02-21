@@ -98,6 +98,9 @@
 
 ## Restricción de igualdad
 
+* Ponemos restricciones de verticalidad y horizontalidad
+* Añadimos restriccción de igualdad
+
 
 
 # Rectángulo con Polilínea

@@ -111,22 +111,35 @@
 
 ## Restricción de igualdad
 
-* Ponemos restricciones de verticalidad y horizontalidad
+* Creamos un rectángulo con restricciones automáticas
 * Añadimos **restriccción de igualdad** entre un vértice horizotal y uno vertical
-* Fijar uno de los vértices al origen
 * **¡Tenemos un cuadrado!**
+* Fijar uno de los vértices al origen
 * Le damos un tamaño de lado de 50 (bien al vertical o al horizontal)
 * Extruimos (100mm)
 
+## Modificación del croquis en 3D
+
+* Abrimos el croquis haciendo doble click sobre él
+* Por defecto, todos los objetos que hay se ocultan para que no nos molesten
+* Desde la pestaña "Modelo" activamos el objeto que hemos creado (si no le hemos cambiado el nombre será Pad)
+* Pasamos a vista modelo de alambres y vemos el objeto en 3D
+* Eliminamos la medida de 50mm y la restricción de igualdad
+* Movemos uno de los vértices del rectángulo (del croquis) y pnchamos en actualizar
+* Nos aparecerá el nuevo objeto modificado
+* Activamos la opción "Actualizar automáticmente"
+* Ahora al mover el vértice automáticamente se nos recompone la figura
+* Ponemos el modo "Como es" para verlo sólido
+
+* **Ejemplo**: Vamos a añadir una arista nueva al croquis, para que sea un pentágono (no regular)
+* Ponemos modo de alhambres para ver mejor el croquis
+ 
 
 
-## Restricciones automáticas
 
 
 
 
-
-# Rectángulo con Polilínea
 
 
 

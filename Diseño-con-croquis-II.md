@@ -83,6 +83,10 @@
 * Por último lo extruimos. Por ejemplo 10mm
 * **Ejercicio 1**: Hacer el Monolito de 2001 Odisea del espacio mediante la extrusión de un croquis. USANDO SOLO LÍNEAS y las restricciones que hemos visto hasta ahora. Dimensiones: 10x40x90
 
+# Rectángulo con Polilínea
+
+
+
 ## Aplicando restricciones II
 * Repetimos el mismo rectángulo, pero con MULTILINEA: Normalmente los contornos cerrados siempre los hacemos con multilinea
 * Hacemos una multilinea cerrada

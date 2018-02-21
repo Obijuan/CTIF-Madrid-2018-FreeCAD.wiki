@@ -143,25 +143,11 @@
 # Rectángulo
 
 * Crearemos un croquis rectangular usando la **herramienta del rectángulo**
+* Nos aparece un rectángulo con las restricciones que ya conocemos
+* **Tiene 4 grados** de libertad: falta por especificar su altura, anchura y posición (x,y)
+* Podemos trabajar con él igual que si lo hubiésemos hecho con la polilínea: elimar aristas, restricciones, etc...
 
-
- 
-
-
-
-
-
-
-
-
-
-
-
-* **Ejercicio**: Hacer el cuadrado, a partir de la herramienta de rectángulos
-
-## Ejemplo: Viga en H
-* Idea: Filosofia de diseño. Como vamos de lo general a lo detallado, añadiendo restricciones
-* RESTRICCIONES AUTOMATICAS ACTIVADAS
+* **Ejercicio**: Viga en H
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-01-10-CTIF-Madrid-FreeCAD/sesion-4/08-02-viga-H.png)
 

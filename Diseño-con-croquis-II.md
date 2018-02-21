@@ -70,6 +70,10 @@
 * Podemos modificar su valor con doble click
 * Fijar la distancia de alguna de las aristas verticales: 60mm
 * Podemos ver sólo las cotas (Filtro de la parte izquierda: Datos de referencia)
+* **Grados de libertad: 2**
+* El objeto ahora se puede mover y no cambia su forma
+* Para posicionarlo: Elegimos un vértice y lo fijamos al origen con una restricción de coincidencia
+* Ahora El rectángulo se pone verde: TODOS los grados de libertad están fijados!
 
 
 

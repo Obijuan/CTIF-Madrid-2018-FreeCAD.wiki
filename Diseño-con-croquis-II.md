@@ -76,6 +76,9 @@
 * Ahora El rectángulo se pone verde: TODOS los grados de libertad están fijados!
 * Eliminamos esta última restricción
 * Fijamos las distancias horizontales y verticales para que el vértice de la esquina inferior izquierda se sitúe en la posición 20, 30 por ejemplo
+* Tendremos una cosa como esta:
+
+
 
 
 

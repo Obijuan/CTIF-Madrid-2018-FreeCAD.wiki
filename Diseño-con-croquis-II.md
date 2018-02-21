@@ -103,10 +103,15 @@
 * Añadimos **restriccción de igualdad** entre un vértice horizotal y uno vertical
 * Fijar uno de los vértices al origen
 * **¡Tenemos un cuadrado!**
+* Le damos un tamaño de lado de 50 (bien al vertical o al horizontal)
+* Extruimos (100mm)
 
 
 
+## Restricciones automáticas
 
+* Activamos las restricciones automáticas (parte de la izquierda)
+* Creamos un croquis nuevo
 
 
 

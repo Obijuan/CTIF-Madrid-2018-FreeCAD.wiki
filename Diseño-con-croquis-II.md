@@ -33,6 +33,10 @@
 * Hay 8 grados de libertad
 * Seleccionamos 2 puntos, uno de cada línea
 * Aplicamos **restricción de coincidencia** --> Bajamos 6 grados de libertad
+* Restricción aparece en la parte izquierda
+* La podemos eliminar: bien pinchando en la restricción izquierda y dándole a SUPR. O Bien en el punto y pulsado SUPR
+* Ponemos 2 líneas más
+* Aplicamos las restricciones de coincidencia para crear un polígono de 4 lados
 
 
 

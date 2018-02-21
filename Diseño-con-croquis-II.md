@@ -37,6 +37,7 @@
 * Hay 8 grados de libertad
 * Seleccionamos 2 puntos, uno de cada línea
 * Aplicamos **restricción de coincidencia** --> Bajamos 6 grados de libertad
+* **¡OJO!** No confundir con el botón de punto
 * Restricción aparece en la parte izquierda
 * La podemos eliminar: bien pinchando en la restricción izquierda y dándole a SUPR. O Bien en el punto y pulsado SUPR
 * El **origen** es un punto fijo sobre el que podemos aplicar esta restricciones

@@ -107,6 +107,8 @@
 * Luego a la izquierda y luego arriba
 * Cerramos poniendo el punto final sobre el inicial y comprobando que se activa la restricción de coincidencia
 
+* **Ejercicio**: Hacer varios rectángulos con las restricciones automáticas, para practicar. Comprobar que han aparecido todas las restricciones
+
 ## Restricción de igualdad
 
 * Ponemos restricciones de verticalidad y horizontalidad

@@ -165,4 +165,6 @@
 
 * Le damos un **redondeo de 3mm** a las aristas verticales
 
+## Restricción de simetría
+
 

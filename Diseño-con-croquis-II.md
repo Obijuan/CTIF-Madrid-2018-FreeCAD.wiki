@@ -157,3 +157,4 @@
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-02.png)
 
+* Le damos un **redondeo de 3mm** a las aristas verticales

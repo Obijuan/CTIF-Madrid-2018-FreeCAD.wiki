@@ -193,12 +193,14 @@
 * Fijar distancia entre rectángulos
 * Esto se usa mucho. Nos permite posicionar taladros y rectángulos en las esquinas del rectángulo auxiliar
 
-## Circunferencia
+## Base rectangular con taladros
 
 * Creamos un nuevo objeto: **Circunferencia**
 * Lo posicionamos en una esquina del rectángulo auxiliar
 * Colocamos tres circunferencias más en los vértices
 * Aplicamos **restricción de igualdad** a las circunferencias
+* **Ejercicio 5**: Base de 60x40mm con 4 taladros en las esquinas. Añadir un taladro central del 20mm de diámetro
+ 
 
 
 

@@ -178,9 +178,11 @@
 
 ## Líneas auxiliares
 
-* Crear un triángulo isósceles
+* Crear un **triángulo isósceles**
 * Base con restricción horizontal
 * Dibujar la **altura** y convertirla en **línea auxiliar**
+* Restricción: **Fijar el angulo** entre base y un lado del triángulo
+* Fijar el ángulo entre la altura y uno de los lados
 
 
 

@@ -199,6 +199,9 @@
 * Lo posicionamos en una esquina del rectángulo auxiliar
 * Colocamos tres circunferencias más en los vértices
 * Aplicamos **restricción de igualdad** a las circunferencias
+* Extruir!
+* Los contornos exteriores los extruye. Los interiores los vacía
+
 * **Ejercicio 5**: Base de 60x40mm con 4 taladros en las esquinas. Añadir un taladro central del 20mm de diámetro
  
 

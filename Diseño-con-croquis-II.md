@@ -149,6 +149,8 @@
 
 * **Ejercicio 2**: Dibujar esta viga en H, Usando una polilínea con restricciones automáticas. Añadir restricciones de igualdad y cotas
 
+* Reforzamos las partes interiores con un **chaflán de 4mm**
+
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-01-10-CTIF-Madrid-FreeCAD/sesion-4/08-02-viga-H.png)
 
 * **Ejercicio 3**: Soporte del móvil usando croquis

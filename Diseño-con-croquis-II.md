@@ -222,7 +222,12 @@
 * Todos los radios iguales: restricción igualdad
 * Extruir!
 
+## Ejercicios:
 
+* **Ejercicio 6**: Pieza de mecano
+
+* Ejercicio 7: Pieza de Lego
+* Ejercicio 8: Portapendrives
 
 
 

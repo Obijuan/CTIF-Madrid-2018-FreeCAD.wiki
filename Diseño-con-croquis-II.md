@@ -167,4 +167,5 @@
 
 ## Restricción de simetría
 
+* Ejemplo de simetría en el eye y: Sección en U
 

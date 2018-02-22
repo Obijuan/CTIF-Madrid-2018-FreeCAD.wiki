@@ -184,5 +184,16 @@
 * Restricción: **Fijar el angulo** entre base y un lado del triángulo
 * Fijar el ángulo entre la altura y uno de los lados
 
+## Rectángulo auxiliar fijado a uno exterior
+
+* Creamos boceto nuevo
+* Rectángulo auxiliar, con simetría en el origen
+* Rectángulo exterior
+* Línea auxiliar entre esquina superior izquierda de los rectángulos, a 45 grados
+* Fijar distancia entre rectángulos
+
+
+
+
 
 

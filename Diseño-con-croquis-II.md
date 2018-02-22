@@ -212,6 +212,15 @@
 
 * Empezamos haciendo **un tablero** de por ejemplo 60x30, centrado en el origen, en un boceto apoyado en el **plano xy**. Espesor de 3mm
 * Seleccionamos la cara inferior y colocamos un **plano de referencia**
+* Creamos un croquis nuevo
+* Rectángulo auxiliar para colocación de patas, con simétrico respecto al origen
+* **Referencia a geomería exterior**: arista superior del tablero
+* Diagonal auxiliar a 45 grados
+* Colocar las circunferencias
+* Radio: 2
+* Fijar distancia
+* Todos los radios iguales: restricción igualdad
+* Extruir!
 
 
 

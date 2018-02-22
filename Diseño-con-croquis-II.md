@@ -191,6 +191,16 @@
 * Rectángulo exterior
 * Línea auxiliar entre esquina superior izquierda de los rectángulos, a 45 grados
 * Fijar distancia entre rectángulos
+* Esto se usa mucho. Nos permite posicionar taladros y rectángulos en las esquinas del rectángulo auxiliar
+
+## Circunferencia
+
+* Creamos un nuevo objeto: **Circunferencia**
+* Lo posicionamos en una esquina del rectángulo auxiliar
+* Colocamos tres circunferencias más en los vértices
+* Aplicamos **restricción de igualdad** a las circunferencias
+
+
 
 
 

@@ -210,7 +210,9 @@
 
 * **Ejemplo**: Haremos una mesa simple, con 4 patas cilíndricas. Será de pequeñas dimensiones
 
-* Empezamos haciendo **un tablero** de por ejemplo 60x30, en un boceto apoyado en el plano xy
+* Empezamos haciendo **un tablero** de por ejemplo 60x30, centrado en el origen, en un boceto apoyado en el **plano xy**. Espesor de 3mm
+* Seleccionamos la cara inferior y colocamos un **plano de referencia**
+
 
 
 

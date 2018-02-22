@@ -208,7 +208,9 @@
 
 * **Regla básica**: Siempre tienen que estar sobre un **plano de referencia**. Si no existe, hay que crearlo
 
-* **Ejemplo**: Haremos una mesa simple, con 4 patas cilíndricas
+* **Ejemplo**: Haremos una mesa simple, con 4 patas cilíndricas. Será de pequeñas dimensiones
+
+* Empezamos haciendo **un tablero** de por ejemplo 60x30, en un boceto apoyado en el plano xy
 
 
 

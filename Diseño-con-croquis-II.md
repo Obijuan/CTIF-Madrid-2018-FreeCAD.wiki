@@ -226,9 +226,13 @@
 
 * **Ejercicio 6**: Pieza de mecano
 
-* Ejercicio 7: Pieza de Lego
-* Ejercicio 8: Portapendrives
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-04.png)
 
+* **Ejercicio 7**: Pieza de Lego
+
+* **Ejercicio 8**: Portapendrives
+
+## Extrusión por revolución
 
 
 

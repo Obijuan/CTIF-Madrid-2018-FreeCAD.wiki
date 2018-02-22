@@ -169,6 +169,7 @@
 
 * Ejemplo de **simetría en el eye y**: Sección en U
 * Ejemplo de **simetría en el eje x**: Pieza en cruz
-* Rectángulo con simetría central
+* Rectángulo con simetría en origen
+
 
 

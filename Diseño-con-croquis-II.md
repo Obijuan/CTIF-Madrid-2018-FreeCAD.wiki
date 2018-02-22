@@ -153,6 +153,8 @@
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-01-10-CTIF-Madrid-FreeCAD/sesion-4/08-02-viga-H.png)
 
+## Restricción de pertenencia a línea
+
 * **Ejercicio 3**: Soporte del móvil usando croquis
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-02.png)

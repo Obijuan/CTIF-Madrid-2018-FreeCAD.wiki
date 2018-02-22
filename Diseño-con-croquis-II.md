@@ -204,6 +204,11 @@
 
 * **Ejercicio 5**: Base de 60x40mm con 4 taladros en las esquinas. Añadir un taladro central del 20mm de diámetro
  
+## Composición de croquis
+
+* **Regla básica**: Siempre tienen que estar sobre un **plano de referencia**. Si no existe, hay que crearlo
+
+* **Ejemplo**: Haremos una mesa simple, con 4 patas cilíndricas
 
 
 

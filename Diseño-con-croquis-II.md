@@ -171,7 +171,9 @@
 * Ejemplo de **simetría en el eje x**: Pieza en cruz
 * Rectángulo con simetría en origen
 * **Ejercicio 4**: Marco
-(dibujo)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-03.png)
+
 * Aplicar un **redondeo exterior de 3mm** y uno **interior de 1mm**
 
 

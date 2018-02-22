@@ -169,7 +169,7 @@
 
 * Ejemplo de **simetría en el eye y**: Sección en U
 * Ejemplo de **simetría en el eje x**: Pieza en cruz
-* Rectángulo con simetría en origen
+* Rectángulo con **simetría en origen**
 * **Ejercicio 4**: Marco
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-03.png)

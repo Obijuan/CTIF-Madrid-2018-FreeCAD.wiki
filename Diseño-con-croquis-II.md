@@ -176,5 +176,11 @@
 
 * Aplicar un **redondeo exterior de 3mm** y uno **interior de 1mm**
 
+## Líneas auxiliares
+
+* Crear un triángulo isósceles
+* Base con restricción horizontal
+* Dibujar la **altura** y convertirla en **línea auxiliar**
+
 
 

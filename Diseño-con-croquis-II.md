@@ -155,8 +155,14 @@
 
 ## Restricción de pertenencia a línea
 
+* Hacer un rectángulo
+* Hacer otro sin una arista
+* Hacer que la arista horizontal superior esté alineada con la superior del otro rectángulo
+
 * **Ejercicio 3**: Soporte del móvil usando croquis
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/S5/pant-02.png)
 
 * Le damos un **redondeo de 3mm** a las aristas verticales
+
+

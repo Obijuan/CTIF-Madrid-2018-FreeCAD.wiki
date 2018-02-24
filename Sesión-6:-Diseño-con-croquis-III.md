@@ -58,5 +58,5 @@ Este es el **plano que** he generado para la pieza de mecano, del ejercicio 1
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-05-pieza-mecano.png)
 
-* ¿Queréis probarlo? Abrir en freecad [La pieza de mecano](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-1-pieza-mecano.fcstd)
+* ¿Queréis probarlo? Abrir en freecad [La pieza de mecano](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-1-pieza-mecano.fcstd). Cambiad al escenario TechDraw y activar la pestaña inferior "Drawing viewer"
 

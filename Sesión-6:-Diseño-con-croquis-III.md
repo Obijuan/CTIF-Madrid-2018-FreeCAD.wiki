@@ -86,6 +86,16 @@ Monóculo diseñado a partir de **2 cróquis** independientes. Para que te sient
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/05-2-monoculo.png)
 
+En el **primer croquis** están las circunferencias interiores y exteriores
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/05-3-monoculo.png)
+
+Se extruyen 3mm y se aplica un redonde interior y exterior de 2mm. Luego el segundo croquis con el mango del monóculo
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/05-4-monoculo.png)
+
+Se extruye 2mm. Y se aplica un redondeo de 0,90mm
+
 ## Ejercicio 6: PCBPrint básico
 
 ## Ejercicio 7: Cuña sujeta-puertas

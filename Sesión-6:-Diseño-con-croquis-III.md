@@ -68,6 +68,14 @@ Este es el **plano** del anillo:
 
 ## Ejercicio 4: Marco 
 
+Marco sencillo. Primero se hace un croquis con dos rectángulos centrados en el origen, con estas dimensiones
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/04-3-marco.png)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/04-4-marco.png)
+
+Y luego se hace un **chaflán de 2mm**
+
 ## Ejercicio 5: Monóculo (like a sir)
 
 ## Ejercicio 6: PCBPrint básico

@@ -98,6 +98,12 @@ Se extruye 2mm. Y se aplica un **redondeo** de 0,90mm
 
 ## Ejercicio 6: PCBPrint básico
 
+Haremos un **PCBPrint muy básico**, con una resistencia y un pulsador
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/06-2-pcbprint.png)
+
+
+
 ## Ejercicio 7: Cuña sujeta-puertas
 
 ## Ejercicio 8: Sujeta manteles

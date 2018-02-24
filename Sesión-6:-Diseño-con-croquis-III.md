@@ -43,7 +43,28 @@ El **plano** es este:
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/02-5-portapendrives.png)
 
-## Ejercicio 3: Anillo básico, acotando el espesor
+## Ejercicio 3: Anillo de osito
+
+Para este componente usaremos **2 croquis** independientes, apoyados en el plano XY
+
+El primer cróquis es el **anillo básico**. Se definen el radio interior (de 10mm) y el grosor (3mm). Este grosor se hace tirando una linea auxiliar sobre el eje x, que pertenece a ambas circunferencias (interior y exterior). Luego se fija su distancia
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/03-2-anillo-osito.png)
+
+En el **segundo croquis** sobre el plano xy, se hacen las **orejas** del osito. Se coloca una circunferencia auxliar para representar el interior. En la segunda parte veremos cómo obtener esta circunferencia del croquis anterior, para no tener que volver a dibujara
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/03-3-anillo-osito.png)
+
+* Colocamos una **línea auxiliar** con un extremo en el origen y en el otro extremo una circunferencia de radio 3mm que será la oreja izquierda. La fijamos a 45 grados
+
+* Para fijar la distancia radial de la oreja al centro, colocamos **un punto** coincidente con la circunferencia de la oreja y con la línea auxiliar radial. Luego hacemos que este punto pertenezca también a la circunferencia interior auxiliar
+
+* La posición de la otra oreja la establecemos mediante una **simetría en el eje y**
+
+Este es el **plano** del anillo:
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/03-5-anillo-osito.png)
+
 
 ## Ejercicio 4: Marco 
 

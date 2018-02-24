@@ -76,6 +76,8 @@ Marco sencillo. Primero se hace un croquis con dos rectángulos centrados en el 
 
 Y luego se hace un **chaflán de 2mm**
 
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/04-5-marco.png)
+
 ## Ejercicio 5: Monóculo (like a sir)
 
 ## Ejercicio 6: PCBPrint básico

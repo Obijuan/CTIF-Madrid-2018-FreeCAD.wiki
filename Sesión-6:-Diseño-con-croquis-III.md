@@ -8,6 +8,9 @@ Vamos a crear varias piezas, para practicar. Usaremos sólo **1 cróquis** y las
 
 ## Ejercicio 1: Pieza de mecano
 
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-2-pieza-mecano-6.png)
+
+
 ## Ejercicio 2: Porta-pendrives
 
 ## Ejercicio 3: Anillo básico, acotando el espesor

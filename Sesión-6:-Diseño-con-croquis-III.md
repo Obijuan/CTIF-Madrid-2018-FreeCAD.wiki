@@ -6,9 +6,24 @@ Vamos a crear varias piezas, para practicar. Usaremos sólo **1 cróquis** y las
 
 **NOTA 2**: No hace falta ir en orden. Podéis empezar por el que más os interese
 
-## Ejercicio 1: Pieza de mecano
+## Ejercicio 1: Pieza de mecano de 6 agujeros
+
+Es la **clásica pieza de mecano** que ya sabemos hacer con geometría constructiva (un cubo al que le cambiamos las dimensiones para hacer la base y le restamos cilindros colocados en las posiciones que nos interesan)
+
+Ahora la haremos usando un **croquis**
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-2-pieza-mecano-6.png)
+
+Guías de diseño:
+
+* La **base** de la pieza es un rectángulo con **simetría con respecto al origen**
+* Sólo se posicionan los 3 taladros de la parte izquierda. La posición de los 3 de la derecha quedan fijados al aplicar **simetrías con respecto al eje y**
+* La distancia entre los centros de los agujeros es de 10mm. Esta distancia la fijamos tirando una linea auxiliar entre sus centros y fijando una distancia de 10. ¡Cuidado! Como estamos sobre el eje x, al tirar la línea, como tenemos las restricciones automáticas activadas, nos pondrá la restricción de horizontalidad y además las de coincidencia con los centros de los agujeros: eso es redundante y nos aparecerá un error en rojo. Simplemente eliminamos la restricción de horizontalidad y seguimos diseñando
+Fijamos la distancia con una cota para los dos agujeros más cercanos al eje y (el izquierdo y el derecho).
+* Para fijar la distancia de los agujeros de la izquierda, tiramos dos líneas auxiliares que unan un agujero con el siguiente. Y aplicamos una restricción de igualdad con la línea auxiliar de 10mm que hemos hecho antes. La distancia entre los agujeros de la derecha se determina automáticamente por la simetría
+* La distancia entre el agujero situado más a la izquierda, y la arista del extremo izquierdo la podemos establecer tirando una línea auxilir de 5mm (como en los casos anteriores). O directamente estableciendo la cota horizontal entre el centro del agujero y el vértice superior izquierdo (o el inferior, igual da)
+
+
 
 
 ## Ejercicio 2: Porta-pendrives

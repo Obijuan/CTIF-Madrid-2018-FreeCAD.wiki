@@ -29,7 +29,6 @@ Fijamos la distancia con una cota para los dos agujeros más cercanos al eje y (
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-3-pieza-mecano-6.png)
 
 
-
 ## Ejercicio 2: Porta-pendrives
 
 ## Ejercicio 3: Anillo básico, acotando el espesor
@@ -47,6 +46,14 @@ Fijamos la distancia con una cota para los dos agujeros más cercanos al eje y (
 ## Ejercicio 9: Ganchos para mesa
 
 ## Ejercicio 10: Mosquetón básico
+
+# Más sobre diseño con Croquis
+
+## Composición de croquis
+
+## Extrusión por revolución
+
+## Referencia a geometrías externas
 
 # Para saber más
 

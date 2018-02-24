@@ -14,7 +14,7 @@ Ahora la haremos usando un **croquis**
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-2-pieza-mecano-6.png)
 
-Guías de diseño:
+**Guías de diseño**:
 
 * La **base** de la pieza es un rectángulo con **simetría con respecto al origen**
 * Sólo se posicionan los 3 taladros de la parte izquierda. La posición de los 3 de la derecha quedan fijados al aplicar **simetrías con respecto al eje y**
@@ -22,7 +22,11 @@ Guías de diseño:
 Fijamos la distancia con una cota para los dos agujeros más cercanos al eje y (el izquierdo y el derecho).
 * Para fijar la distancia de los agujeros de la izquierda, tiramos dos líneas auxiliares que unan un agujero con el siguiente. Y aplicamos una restricción de igualdad con la línea auxiliar de 10mm que hemos hecho antes. La distancia entre los agujeros de la derecha se determina automáticamente por la simetría
 * La distancia entre el agujero situado más a la izquierda, y la arista del extremo izquierdo la podemos establecer tirando una línea auxilir de 5mm (como en los casos anteriores). O directamente estableciendo la cota horizontal entre el centro del agujero y el vértice superior izquierdo (o el inferior, igual da)
+* La **guerra** en el diseño con restricciones siempre está en la **sobre-restricción**: Si establecemos una restricción más de lo necesario, no podremos seguir diseñando correctamente. Como **regla**: siempre que coloquemos un elemento o una restricción, comprobamos los grados de libertad y nos aseguramos que hay un texto verde. Si aparece un texto rojo, es que hay restricciones incompatibles. Eliminamos la última y le otra pensada
 
+* Este es el croquis que yo he hecho... pero... recordad: se puede hacer de muchísimas maneras diferentes. Y la mía seguro que no es la mejor :-)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-3-pieza-mecano-6.png)
 
 
 
@@ -43,5 +47,15 @@ Fijamos la distancia con una cota para los dos agujeros más cercanos al eje y (
 ## Ejercicio 9: Ganchos para mesa
 
 ## Ejercicio 10: Mosquetón básico
+
+# Para saber más
+
+## Escenario TechDraw
+
+FreeCAD 0.17 viene con un escenario nuevo que nos permite **crear planos** para fabricación: **TechDraw**. Todavía es muy básico, y somo todas las cosas nuevas, hay que usarlo con precaución, y siempre guardando nuestro diseño para no perder nada.
+
+Este es el **plano que** he generado para la pieza de mecano, del ejercicio 1
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/01-05-pieza-mecano.png)
 
 

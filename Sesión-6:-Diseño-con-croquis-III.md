@@ -80,6 +80,12 @@ Y luego se hace un **chaflán de 2mm**
 
 ## Ejercicio 5: Monóculo (like a sir)
 
+Monóculo diseñado a partir de **2 cróquis** independientes. Para que te sientas "like a sir"
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/05-2-monoculo.jpg)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/05-2-monoculo.png)
+
 ## Ejercicio 6: PCBPrint básico
 
 ## Ejercicio 7: Cuña sujeta-puertas

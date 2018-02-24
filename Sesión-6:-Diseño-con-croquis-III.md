@@ -35,6 +35,14 @@ Porta-pendrives clásico, como el que ya hemos hecho con geometría constructiva
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/02-3-portapendrives.png)
 
+El cuerpo lo hacemos rectangular, y lo **redondeamos** una vez terminado. El croquis es este:
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/02-4-portapendrives.png)
+
+El **plano** es este:
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/02-5-portapendrives.png)
+
 ## Ejercicio 3: Anillo básico, acotando el espesor
 
 ## Ejercicio 4: Marco 

@@ -31,6 +31,10 @@ Fijamos la distancia con una cota para los dos agujeros más cercanos al eje y (
 
 ## Ejercicio 2: Porta-pendrives
 
+Porta-pendrives clásico, como el que ya hemos hecho con geometría constructiva, pero diseñado con un croquis. Las **ranuras** donde se alojan los pendrives son **vaciados completos** (atraviesan la pieza). Lo hacemos así porque estamos trabajando en este ejemplo sólo con **1 croquis**. Para hacer vaciados que no atraviesen toda la pieza hay que hacerlo en 2 croquis (lo veremos en la segunda parte)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/02-3-portapendrives.png)
+
 ## Ejercicio 3: Anillo básico, acotando el espesor
 
 ## Ejercicio 4: Marco 

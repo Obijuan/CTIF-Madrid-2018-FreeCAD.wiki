@@ -120,6 +120,7 @@ Aunque **no es necesario**, si quisiéramos eliminar todos los grados de liberta
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/06-5-pcbprint.png)
 
+Por último, **extruimos 1.2mm** y aplicamos un **redondeo de 2mm**. Ya tenemos nuestra placa lista para imprimir y soldarle los componentes
 
 ## Ejercicio 7: Cuña sujeta-puertas
 

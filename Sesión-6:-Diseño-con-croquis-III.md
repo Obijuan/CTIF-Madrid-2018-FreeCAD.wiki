@@ -230,6 +230,7 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 * Le damos a extrusión por trayectoria
 * Pinchamos en Objeto y seleccionamos la élice
 * En orientación de la sección le damos a **ángulo fijo**
+* Le damos a aceptar. Nos aparece un menú con tres opciones: Pinchamos por ejemplo en la segunda
 
 
 ## Interpolación de secciones

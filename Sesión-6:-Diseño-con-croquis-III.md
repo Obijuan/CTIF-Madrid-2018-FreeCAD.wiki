@@ -217,6 +217,8 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 
 ## Repeticiones
 
+## Dar espesor
+
 # Para saber más
 
 ## Escenario TechDraw

@@ -220,6 +220,8 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 * Donde pone perfil, pinchamos en objeto y seleccionamos la trayectoria
 * El croquis se extruirá a lo largo de la trayectoria
 
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/13-2-extrusion-trayectoria.png)
+
 ## Extrusión con torsión
 
 ## Interpolación de secciones

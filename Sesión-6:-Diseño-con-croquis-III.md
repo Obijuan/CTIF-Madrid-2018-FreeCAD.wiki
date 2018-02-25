@@ -102,7 +102,17 @@ Haremos un **PCBPrint muy básico**, con una resistencia y un pulsador
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/06-2-pcbprint.png)
 
+La clave para hacer los PCBprints es **modificar la cuadrícula** para que la separación sea de **2.54mm**, que es el paso estándar usado en casi todos los **componentes pasantes** (though-hole) de electrónica. Es el mismo paso que tienen las **protoboards**
 
+También activamos la opción de **ajustarse a la cuadrícula**
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/06-4-pcbprint.png)
+
+Ahora empezamos a colocar los **taladros de los componentes**, situando sus centros en **los puntos de la cuadrícula**. Con una protoboard al lado, podemos saber cuántos cuadritos hay de separación para cada componente. Así, el conector macho de 3 pines tiene cada pata en puntos contigûos (longitud de 3 cuadros). La resistencia ocupa en total 5 cuadros (una pata en el inicial y la otra en el final). El pulsador ocupa 4 cuadros horizontales y 3 verticales
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/06-3-pcbprint.png)
+
+El **radio** del taladro lo hacemos de **0.7mm**. Finalmente hacemos el rectángulo perímetro que contiene todos los taladros (también ajustado a la cuadrícula).  No estableceremos restricciones
 
 ## Ejercicio 7: Cuña sujeta-puertas
 

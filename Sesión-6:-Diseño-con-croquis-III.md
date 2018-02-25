@@ -232,6 +232,7 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 * En orientación de la sección le damos a **ángulo fijo**
 * Le damos a aceptar. Nos aparece un menú con tres opciones: Pinchamos por ejemplo en la segunda
 
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/14-2-extrusion-torsion.png)
 
 ## Interpolación de secciones
 

@@ -144,6 +144,25 @@ Al extruirlo le damos a la propiedad de **Simétrico al plano**. Esto son los **
 
 ## Ejercicio 8: Ganchos para mesa
 
+Haremos un **gancho** que se acopla a una mesa, bien para **fijar manteles** de papel, o bien para **colgar cosas** de la mesa: bolsos, llaves, etc...
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/08-2-gancho-mesa.png)
+
+Creamos un croquis en el **plano zx** con la forma del gancho. Está diseñado para usarse en mesas con tablero de **20mm** de grosor. Observa que las dos partes del gancho de sujección **NO** son paralelas. Se ha hecho así para que hagan **presión** al colocarse. El croquis con sus restricciones es este:
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/08-3-gancho-mesa.png)
+
+Luego lo **extruimos 10m** y aplimos **redondeos** y **chaflanes**
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/08-4-gancho-mesa.png)
+
+Finalmente se imprime y lo usamos :-)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/08-5-gancho-mesa.png)
+
+Estos son los **planos** (aunque faltan cotas por poner)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/08-8-gancho-mesa.png)
 
 # Más sobre diseño con Croquis
 

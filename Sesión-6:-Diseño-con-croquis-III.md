@@ -236,6 +236,10 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 
 ## Interpolación de secciones
 
+* Creamos un croquis nuevo, en el plano xy, con un rectángulo con simetría de origen
+* Creamos otro croquis, también en el plano xy
+* 
+
 ## Repeticiones
 
 ## Dar espesor

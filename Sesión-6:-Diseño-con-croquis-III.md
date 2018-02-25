@@ -244,6 +244,8 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 * Le damos a añadir sección y pinchamos en la circunferencia
 * Nos aparece la figura. Le damos a aceptar
 
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/15-2-interpolacion-secciones.png)
+
 ## Repeticiones
 
 ## Dar espesor

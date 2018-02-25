@@ -211,6 +211,15 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 
 ## Extrusión por trayectoria
 
+* Creamos un croquis nuevo con una trayectoria
+* Pueder ser una circunferencia, un arco o una curva (B-spline)
+* Colocamos un plano y seleccionamos la curva: el plano se colocará normal al punto inicial de la curva
+* Seleccionamos el plano y colocamos un croquis encima. El origen se sitúa coincidente con el comienzo de la curva
+* Ponemos un rectángulo, por ejemplo, con simetría de origen
+* Ahora le damos al icono de extrusión por trayectoria (Barrido del croquis....)
+* Donde pone perfil, pinchamos en objeto y seleccionamos la trayectoria
+* El croquis se extruirá a lo largo de la trayectoria
+
 ## Extrusión con torsión
 
 ## Interpolación de secciones

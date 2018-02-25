@@ -136,6 +136,12 @@ Al extruirlo le damos a la propiedad de **Simétrico al plano**. Esto son los **
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/07-3-calzador-puerta.png)
 
+¡Y aquí lo podemos ver **impreso** y en **acción**!
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/07-06-calzador-puertas.png)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/07-07-calzador-puertas.png)
+
 ## Ejercicio 8: Ganchos para mesa
 
 

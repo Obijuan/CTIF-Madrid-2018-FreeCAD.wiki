@@ -128,6 +128,14 @@ Esto son los **planos**
 
 ## Ejercicio 7: Cuña para calzar puertas
 
+Este es un ejercicio muy sencillo: una **cuña** para calzar las puertas y que no se cierren. El croquis lo situamos sobre el **plano vertical xz**
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/07-2-calzador-puerta.png)
+
+Al extruirlo le damos a la propiedad de **Simétrico al plano**. Esto son los **planos**
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/07-3-calzador-puerta.png)
+
 ## Ejercicio 8: Ganchos para mesa
 
 

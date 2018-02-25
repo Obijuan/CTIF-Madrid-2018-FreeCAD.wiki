@@ -183,6 +183,8 @@ Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta
 * Hacemos visible la pieza original (en modo de alhambres)
 * Le damos a la opción: **Crear una arista vinculada a una geometría externa**
 * Seleccionamos la arista superior. Se pondrá de color violeta
+* Vemos que es una arista fija: No la podemos mover
+* Establecemos restricciones relativas a ella, como si fuese una línea más de nuestro croquis
 
 
 ## Extrusión por revolución

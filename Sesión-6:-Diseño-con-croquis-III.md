@@ -215,6 +215,8 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 
 ## Interpolación de secciones
 
+## Repeticiones
+
 # Para saber más
 
 ## Escenario TechDraw

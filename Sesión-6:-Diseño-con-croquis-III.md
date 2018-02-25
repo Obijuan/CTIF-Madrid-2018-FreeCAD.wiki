@@ -190,7 +190,8 @@ Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta
 
 ### Ejercicio 9: Llavero con texto
 
-* Añade otro croquis al marco anterior para crear asa para el llavero
+* Añade otro croquis al marco anterior para crear el asa para el llavero
+* Este asa la hacemos mediante un arco
 * Añade recondeos en las esquinas, de 3mm
 * Vete al escenario draft y pon un texto (te acuerdas de cómo se hacía?)
 * Vete al escenario part y extruye el texto

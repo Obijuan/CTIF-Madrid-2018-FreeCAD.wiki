@@ -168,6 +168,12 @@ Estos son los **planos** (aunque faltan cotas por poner)
 
 ## Composición de croquis
 
+Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta ahora hemos usados los estándares: plano xy (horizontal) y los verticales (xz, yz). Pero podemos crear croquis sobre otros planos
+
+* Creamos un croquis nuevo con un rectángulo de 60x30 con simetría de origen
+* Lo extruimos 4mm (por ejemplo)
+* Situamos un plano de referencia sobre la cara superior. 
+
 ## Extrusión por revolución
 
 ## Referencia a geometrías externas

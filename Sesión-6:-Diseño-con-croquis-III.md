@@ -237,8 +237,9 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 ## Interpolación de secciones
 
 * Creamos un croquis nuevo, en el plano xy, con un rectángulo con simetría de origen
-* Creamos otro croquis, también en el plano xy
-* 
+* Creamos otro croquis, también en el plano xy (ponemos una circunferencia, por ejemplo)
+* En las propiedades del segundo esquema pinchamos en "map mode" (los 3 puntos)
+* En la ventana que se abre ponemos z=20
 
 ## Repeticiones
 

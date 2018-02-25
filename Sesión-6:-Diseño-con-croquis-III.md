@@ -185,7 +185,8 @@ Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta
 * Seleccionamos la arista superior. Se pondrá de color violeta
 * Vemos que es una arista fija: No la podemos mover
 * Establecemos restricciones relativas a ella, como si fuese una línea más de nuestro croquis
-
+* Tiramos una línea auxiliar a 45 grados que una los vértices superiores izquierdos de ambos rectángulos
+* Establecemos una cota horizontal para el marco de 4mm
 
 ## Extrusión por revolución
 

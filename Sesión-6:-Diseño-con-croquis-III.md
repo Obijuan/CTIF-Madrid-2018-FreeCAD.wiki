@@ -177,9 +177,11 @@ Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta
 * Situamos otro rectángulo en el interior del otro
 * Aplicamos un vaciado de 3mm
 
-## Extrusión por revolución
-
 ## Referencia a geometrías externas
+
+* Vamos a ligar el croquis del vaciado con el croquis original, para hacer que el vaciado esté situado a 4mm de los lados
+
+## Extrusión por revolución
 
 # Para saber más
 

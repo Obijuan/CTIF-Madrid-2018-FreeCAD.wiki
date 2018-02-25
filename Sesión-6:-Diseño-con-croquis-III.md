@@ -180,6 +180,10 @@ Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta
 ## Referencia a geometrías externas
 
 * Vamos a ligar el croquis del vaciado con el croquis original, para hacer que el vaciado esté situado a 4mm de los lados
+* Hacemos visible la pieza original (en modo de alhambres)
+* Le damos a la opción: **Crear una arista vinculada a una geometría externa**
+* Seleccionamos la arista superior. Se pondrá de color violeta
+
 
 ## Extrusión por revolución
 

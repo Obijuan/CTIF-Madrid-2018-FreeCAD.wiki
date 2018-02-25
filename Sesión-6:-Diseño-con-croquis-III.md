@@ -112,7 +112,14 @@ Ahora empezamos a colocar los **taladros de los componentes**, situando sus cent
 
 ![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/06-3-pcbprint.png)
 
-El **radio** del taladro lo hacemos de **0.7mm**. Finalmente hacemos el rectángulo perímetro que contiene todos los taladros (también ajustado a la cuadrícula).  No estableceremos restricciones
+En este ejemplo estoy mostrando los **modelos de los componentes 3D** (resistencia, pulsador y conector) para mostrar la idea, pero no hace falta para el diseño del PCBprint. 
+
+El **radio** del taladro lo hacemos de **0.7mm**. Finalmente hacemos el rectángulo perímetro que contiene todos los taladros (también ajustado a la cuadrícula).  Hacemos coincidir su esquina inferior izquierda con el origen de coordenadas. No hace falta establecer restricciones
+
+Aunque **no es necesario**, si quisiéramos eliminar todos los grados de libertad, **seleccionamos** todos los **centros de los taladros**, y la **esquina superior derecha** de la placa, y le damos a la **restricción de bloqueo** (Candado) para que se fijen automáticamente sus cotas verticales y horizontales. Luego las reordenamos opcionalmente a mano para que se vean mejor
+
+
+
 
 ## Ejercicio 7: Cuña sujeta-puertas
 

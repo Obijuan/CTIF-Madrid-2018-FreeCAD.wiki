@@ -203,6 +203,14 @@ Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta
 
 ## Extrusión por revolución
 
+También podemos realizar la **extrusión por revolución**. Vamos a crear una **Ficha** como esta:
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/11-3-ficha.png)
+
+En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mitad de la sección de la pieza**. Luego aplicamos la extrusión por revolución para crear la ficha completa
+
+
+
 # Para saber más
 
 ## Escenario TechDraw

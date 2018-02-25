@@ -118,7 +118,7 @@ El **radio** del taladro lo hacemos de **0.7mm**. Finalmente hacemos el rectáng
 
 Aunque **no es necesario**, si quisiéramos eliminar todos los grados de libertad, **seleccionamos** todos los **centros de los taladros**, y la **esquina superior derecha** de la placa, y le damos a la **restricción de bloqueo** (Candado) para que se fijen automáticamente sus cotas verticales y horizontales. Luego las reordenamos opcionalmente a mano para que se vean mejor
 
-
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/06-5-pcbprint.png)
 
 
 ## Ejercicio 7: Cuña sujeta-puertas

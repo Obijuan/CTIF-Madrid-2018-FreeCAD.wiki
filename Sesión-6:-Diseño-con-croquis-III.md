@@ -224,6 +224,14 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 
 ## Extrusión con torsión
 
+* Desde el escenario part creamos una espiral 3D: (Creación de primitivas geométricas)
+* Altura: 30, paso: 120
+* Desde part design creamos un nuevo croquis en el plano xy, con un rectángulo, por ejemplo
+* Le damos a extrusión por trayectoria
+* Pinchamos en Objeto y seleccionamos la élice
+* En orientación de la sección le damos a **ángulo fijo**
+
+
 ## Interpolación de secciones
 
 ## Repeticiones

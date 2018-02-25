@@ -209,7 +209,11 @@ También podemos realizar la **extrusión por revolución**. Vamos a crear una *
 
 En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mitad de la sección de la pieza**. Luego aplicamos la extrusión por revolución para crear la ficha completa
 
+## Extrusión por trayectoria
 
+## Extrusión con torsión
+
+## Interpolación de secciones
 
 # Para saber más
 

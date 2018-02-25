@@ -248,7 +248,20 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 
 ## Repeticiones
 
+* Hacemos un croquis nuevo con un rectángulo centrado en origen. Lo extruimos 10mm
+* Colocamos un plano de referencia encima
+* Ponemos otro rectángulo menor, en la izquierda del rectágulo inicial
+* Lo vaciamos una distancia de por ejemplo 5mm
+* Seleccionamos el elemento recién creado y pinchamos en el icono de repetición
+* Seleccionamos una distancia total de por ejemplo 30 y un número de repeticiones igual a 8
+
+* Las repeticiones también pueden ser axiales
+
+
 ## Dar espesor
+
+* Creamos un croquis con una polilinea cerrada, y lo extruimos
+* Le damos al icono de crear espesor 
 
 # Para saber más
 

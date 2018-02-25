@@ -239,7 +239,10 @@ En el **plano vertical xz** colocamos un croquis, que se corresponda con la **mi
 * Creamos un croquis nuevo, en el plano xy, con un rectángulo con simetría de origen
 * Creamos otro croquis, también en el plano xy (ponemos una circunferencia, por ejemplo)
 * En las propiedades del segundo esquema pinchamos en "map mode" (los 3 puntos)
-* En la ventana que se abre ponemos z=20
+* En la ventana que se abre ponemos z=20, para que el croquis se sitúe a una altura de 20mm del suelo
+* Seleccionamos el primer croquis y pichamos en el icono de Interpolación de secciones ("Desplegando un persil seleccionado a través...)
+* Le damos a añadir sección y pinchamos en la circunferencia
+* Nos aparece la figura. Le damos a aceptar
 
 ## Repeticiones
 

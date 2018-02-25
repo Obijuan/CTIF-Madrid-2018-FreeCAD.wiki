@@ -197,6 +197,9 @@ Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta
 * Vete al escenario part y extruye el texto
 * Crea un elemento nuevo: part y mete el marco y el texto dentro
  
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/10-3-llavero-nombre.png)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/Sesion-6/10-4-llavero-nombre.png)
 
 ## Extrusión por revolución
 

@@ -188,6 +188,15 @@ Los croquis se tienen que situar siempre sobre un **plano de referencia**. Hasta
 * Tiramos una línea auxiliar a 45 grados que una los vértices superiores izquierdos de ambos rectángulos
 * Establecemos una cota horizontal para el marco de 4mm
 
+### Ejercicio 9: Llavero con texto
+
+* Añade otro croquis al marco anterior para crear asa para el llavero
+* Añade recondeos en las esquinas, de 3mm
+* Vete al escenario draft y pon un texto (te acuerdas de cómo se hacía?)
+* Vete al escenario part y extruye el texto
+* Crea un elemento nuevo: part y mete el marco y el texto dentro
+ 
+
 ## Extrusión por revolución
 
 # Para saber más

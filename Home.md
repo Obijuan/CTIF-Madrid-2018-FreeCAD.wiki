@@ -25,7 +25,11 @@ Utilizaremos la **última versión** de FreeCAD, que está a punto de salir: la 
 
 ## Fotos
 
-![]()
+* No están todos los participates. En total había 24
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/Home/Foto-1.jpg)
+
+![](https://github.com/Obijuan/CTIF-Madrid-2018-FreeCAD/raw/master/wiki/Home/Foto-2.jpg)
 
 * [Fotos en máxima resolución en este albun en Google Photo](https://photos.app.goo.gl/og4OmJfHsPynEkRz2)
 

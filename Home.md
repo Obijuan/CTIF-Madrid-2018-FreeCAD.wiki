@@ -21,6 +21,14 @@ Curso del [CTIF Madrid Capital](http://ctif.madridcapital.educa.madrid.org/)
 
 Aprender a manejar la **herramienta libre** de diseño 3D **FreeCAD**, haciendo énfasis en su aplicación para la **impresión 3D**
 
+Utilizaremos la **última versión** de FreeCAD, que está a punto de salir: la **0.17**
+
+## Fotos
+
+![]()
+
+* [Fotos en máxima resolución en este albun en Google Photo](https://photos.app.goo.gl/og4OmJfHsPynEkRz2)
+
 ## Sobre el formador
 
 [[https://github.com/Obijuan/Curso-Electronica-Digital-para-makers-con-FPGAs-Libres/raw/master/doc/Capitulo-00-Ficha/obijuan-o-reilly-open-source-award.jpg]]
